@@ -1,70 +1,206 @@
 [
   {
-    "title": "Iran-linked hackers claim US jail breach, hijacked tablets, and bomb threats - The Independent",
-    "summary": "Iran-linked hackers claim US jail breach, hijacked tablets, and bomb threats The Independent",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaWlTelJ1SDJHUXUzTFJKM1JNRHBFRDdEemtqZlNmLWFKN3NaR3dQczRodTZqNDRPeEdpemIxbUpEQlRmSVlCbkIwRmt0VUVEWWdhZlJaWnBQUzlZeUQxa3hZVVlzWFZSbGV3bDBRVFY5LWNCcDR3NDBlN3JMazhWbGRSQVF5VlF0OGJNR3FSVS00ekNUREVGTU5fdzk?oc=5",
-    "source": "The Independent",
-    "published_at": "2026-12-04T11:42:00+00:00",
-    "raw_pub_date": "Fri, 04 Dec 2026 11:42:00 GMT",
+    "title": "Sharif, Pezeshkian hold talks as US-Iran truce efforts continue - Egyptian Gazette",
+    "summary": "Sharif, Pezeshkian hold talks as US-Iran truce efforts continue Egyptian Gazette",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3NTd201Y2FGT1pzMlQ0RVBKcUdISjVKS3d5dy1FZDRiR1lMc2JhVHZVS291RGhwU0wtaDVqSWRibjd2M0tzZ2dIaDFaanNwazB6UkJEblpHSW1XQTNWeW5jRW8wY0VqeVNQTFc1dk45TzJxNTRoZVVGcG9PSXJod0dXUnl4czhJTjh1d0doaG80WElfeUgyUFM3Z3p6c1U?oc=5",
+    "source": "Egyptian Gazette",
+    "published_at": "2026-12-04T15:26:52+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 15:26:52 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+ceasefire&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "7e50596bb46fd2e218e8cdaa941fb0b167d5721c",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "negotiation",
+      "strength": 0.85,
+      "reason": "Officials held talks amid ongoing truce efforts, indicating active diplomatic engagement between parties.",
+      "event_key": "iran us truce talks sharif pezeshkian"
+    }
+  },
+  {
+    "title": "A trader just placed a $11K bet against US-Iran effective ceasefire continuing through December 15, 2026 - Quiver Quantitative",
+    "summary": "A trader just placed a $11K bet against US-Iran effective ceasefire continuing through December 15, 2026 Quiver Quantitative",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0E1Nll2emo5VG9sbGxvZnZLYlhGWExndlh5X2FJYVJQa0FuckY5cEdVbU8wNm44enlXejljRDNFZEotQjNxSVh5bU0wR2VSYjNxblpFYjh5SnFoOUhEZUhQdW45dWFMTzNKZFA3d2R3eERxY29xcVZLSTZQbGRHSnYtMGhnR2lXOXJOT3dRUnZZeEdxQl9ldzA3c0ZuX05JTjR2LU5jNFF3YXVIUHVLWjNCNzFSNHd0X0FUTE9wa2R2RUJmbWpHanJUbDNLSDMyNXFhVjJCazc?oc=5",
+    "source": "Quiver Quantitative",
+    "published_at": "2026-12-04T16:00:00+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+ceasefire&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "d187c739cd0d61381c7343188f1094fdbd43cb94",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.2,
+      "reason": "Market bet about a ceasefire outcome, not reporting diplomatic or military developments.",
+      "event_key": "market bet against us iran ceasefire"
+    }
+  },
+  {
+    "title": "Live - Iran welcomes Pakistan's offer to resume US talks - Iran International",
+    "summary": "Live - Iran welcomes Pakistan's offer to resume US talks Iran International",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yRllyeVpYc2Nwa0dOamg2Tng0bWVvS2ZCam4zSHdpbDVjZWs1RHM0MUJNRWRJNGlmWlAyNjNtUmw1bjViUUNnbDByaHRjZ3djSWhIdy1QSnVTaWRKT2c?oc=5",
+    "source": "Iran International",
+    "published_at": "2026-12-04T20:54:51+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 20:54:51 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "6be9c9f36def394cd8f444f3140017b6138cdc1b",
+    "article_id": "6ce2a5198abc1e13b727286aa517210406d55ce1",
     "source_weight": 1.0,
     "classification": {
-      "label": "escalation",
-      "strength": 0.6,
-      "reason": "Iran-linked hackers carried out hostile cyber intrusions and threats against US targets, increasing tensions without direct military strike.",
-      "event_key": "iran linked hackers us jail breach bomb threats"
+      "label": "negotiation",
+      "strength": 0.9,
+      "reason": "Pakistan offered to resume talks and Iran welcomed mediation to restart US-Iran dialogue.",
+      "event_key": "pakistan offers resume iran us talks"
     }
   },
   {
-    "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait - CNBC",
-    "summary": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait CNBC",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sMnZJYU85MGlCSTVNRWFmcnpybGY5RUxfcFBHNGllX29hQVp1NFdXNGRTeXlIZlBmV1RNS2xyV0dyMlFnbkZLZm5lSzdORDJvdkpHYTE5LUZKbGs4bjNDcmdUNkEyY2xHVXlMMTdnX2zSAXZBVV95cUxOLTNKX2lncHIxM2R1MFJxWEpxaF9QelpIT01Ka0gycHpQeGNJRTgtSHhnQnpuWDExS0txazYwX0NBT1JMYXFvWE1lQ0VXR0d1aTJxYmRLTmlWaG9oYWwxWFZNWmpMTDRXakxiNVk2UTFUenBod2FB?oc=5",
-    "source": "CNBC",
-    "published_at": "2026-12-04T06:57:20+00:00",
-    "raw_pub_date": "Fri, 04 Dec 2026 06:57:20 GMT",
+    "title": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting - Fox News",
+    "summary": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting Fox News",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSHRSUV9nM0pJVGRiWWljRl9TemVLTWlmWVVfWUZZbG1tTVgzUExOcGVGMXFxTUt3akVBeGl1RHo3NUM1d1hxZy1xQ1VzOXNSa3o1MUN3QnRLdF9TdDZtMDFfYW1UZzRfdWZvXzBWRi05U3ExcXhxQnFsUkZibDV3dFcwbXllNkI3TnZqa1o2aUpsZGIzX1lWNDM0ZTZmYUJVZ3QzczMtcEZ6alFidEU4b0l5aUhsa3Q0NHVncWVWRdIBxAFBVV95cUxOeFBma1hJSkdrMTM4ZTktRkxDTnpRTmlfY2Y1WElTclUzZDdiTDhNLVc5cWlPQWh3b1l2TXp1eWExSmNVUHlXZUlDOF9JTHIxa3N1VU9pSThzNTd1VTY0MEJNaEJoSVBsNDB0dWxhNVNabXB3UmRzQUt1QXd2ZzhfM2JLRUYwWHlGYVBTNkFkcE1hME1lRkVKZTMxSE9MdE1jRThBX3daSVJPZkdwd1ZnVmQ4d1NZdXhXdWpzTXpiR2h5U1Nt?oc=5",
+    "source": "Fox News",
+    "published_at": "2026-12-04T18:14:09+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 18:14:09 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "d7afc940c86b92c82f873980a98899fdf03d4591",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "negotiation",
+      "strength": 0.8,
+      "reason": "Iranian president explicitly welcomes US talks and seeks peaceful resolution to months of fighting.",
+      "event_key": "iran welcomes us talks peaceful resolution"
+    }
+  },
+  {
+    "title": "Pakistan PM Offers to Host Iran, US Talks in Islamabad - U.S. News & World Report",
+    "summary": "Pakistan PM Offers to Host Iran, US Talks in Islamabad U.S. News & World Report",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTF8ya1c1Z0NWUHM2VlZmYzQ3QXdsREYwWjduSGhBZFJyTFlrNVhTMlBad1p2NExvT1JSelRodi1uWTVVZFJ6d3R0STVzZDl6STVZWkJiZmpOZnBpMjhGTkJvdXJJb0JMQVBRWjZEa0F2U3RIci1Mb0ZOZTROV0lCYjFOYlE4alRvLWpVMGxtT1RmYnlpR3RSZ2plQ3FoeUhyRmlZajg5R2FJZm8?oc=5",
+    "source": "U.S. News & World Report",
+    "published_at": "2026-12-04T15:38:24+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 15:38:24 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "9ad210f783f009cfd627ee17c97d4e3e6acf997b",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "negotiation",
+      "strength": 0.8,
+      "reason": "Pakistan offering to host Iran-US talks indicates mediation and active diplomatic engagement.",
+      "event_key": "pakistan offers host iran us talks"
+    }
+  },
+  {
+    "title": "Iran turns to British mediation in US talks - Telegraph - Iran International",
+    "summary": "Iran turns to British mediation in US talks - Telegraph Iran International",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wLWVPWVJNczE5QmtLNFNUaVJsV1FTSVhGRXVLV1Jhem51RmY4MW1WUUVkWlpCMGkzSFo5VndFUUVvUzJwUGtlZjBSN1g?oc=5",
+    "source": "Iran International",
+    "published_at": "2026-12-04T20:28:38+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 20:28:38 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "25745e0e91021c4376324fa9b1e65b5becc4f59c",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "negotiation",
+      "strength": 0.85,
+      "reason": "Iran seeks British mediation for talks with the US, indicating active diplomatic engagement.",
+      "event_key": "iran seeks british mediation us talks"
+    }
+  },
+  {
+    "title": "US-Iran talks: Pakistan offers to host, Iran sets 7 terms - DNE Africa",
+    "summary": "US-Iran talks: Pakistan offers to host, Iran sets 7 terms DNE Africa",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NVEltSDBHTzl0d0FkVHpfUWUyc2FVQkFFSnlhbW9JS09Uelk3SXp2eEVsbFdhYS0xdFR2OTltdlZ4VDlieUY0elY2VllHZ0I2YktGQkhSR0VHSjdvRzRGNENXcjJjOUI0WnRUbzR3?oc=5",
+    "source": "DNE Africa",
+    "published_at": "2026-12-04T17:59:13+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 17:59:13 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "23d87746245681b6daa4d6eed56f4aaed0cd0887",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "negotiation",
+      "strength": 0.9,
+      "reason": "Pakistan offered to host US‑Iran talks and Iran set seven terms, indicating diplomatic negotiations.",
+      "event_key": "pakistan offers host us iran talks iran sets 7 terms"
+    }
+  },
+  {
+    "title": "Iran said to seek UK's help in talks with US - Breakingthenews.net",
+    "summary": "Iran said to seek UK's help in talks with US Breakingthenews.net",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ3pJd19rWG9qeTVKNlRyNEd5cGt6bGhleExCVkIwXzA3ZFBjVkNMNzBxU1FUbWVKZ1ZOU3k2dXlTX3l0ci03aVRqNnJBRUIyTnhYc2RWcGJaWHYtY2hqQW9IdTVjUC05cXB3Y3dkYkpxdU1xbUFCOWVPeWZhaHZYbE80UEJjWkxIWUktWXBaZlNONEk?oc=5",
+    "source": "Breakingthenews.net",
+    "published_at": "2026-12-04T20:44:00+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 20:44:00 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "4b1d944aa988d21bc07c184c5ca71fb7b319afd4",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "negotiation",
+      "strength": 0.8,
+      "reason": "Iran seeking UK help to engage the US indicates mediation and diplomatic talks.",
+      "event_key": "iran seeks uk mediation with us"
+    }
+  },
+  {
+    "title": "US strikes second Iranian sea drone trying to lay mines in Strait of Hormuz: CENTCOM - KATV",
+    "summary": "US strikes second Iranian sea drone trying to lay mines in Strait of Hormuz: CENTCOM KATV",
+    "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQUUdXTDVIb0toZC1keU9KdGdtUU5fWGJIRHdJSExFVXpnZ3Jkb05ZNE0xelE5alZ5Qmxxckg0WDZqczd6bEh4RXk1QU4xTUVIZkxmOWlrN0pVVlItUmExanRHUDRqVjZwb0lqYVY1aU45dmlEZjM5cUJaSmpYTTd0dVlEMHBzX3kycmhtSVJWb25aUE9tbkJfWlFTc0s1UEhnNVJEXzV0SkdQMWRYYWVWMldKOFA2S3BHMTBkanBtc2g2dzhPVldnc0sxaGxPdV9LcDVpVXFad2lTNzZ5Ql9XeC1JdUI4S3FWeUdRdTYxeUNyemtUbmRWMUxqTmY3SmFHZ09VaFdkaUR4cjNWQmE4dU9nSGZwTllMdE5mOWpDRjlReXpJVkhqdGpHQ0VyUkdmbXpxci1yV2Iyc29PTDA2eFVRSmJOZjU4TFhBaXB3TmhkWWhHWEtYNzZTMktVdGw2Z21EamZ1SnJ2Wm8z?oc=5",
+    "source": "KATV",
+    "published_at": "2026-12-04T18:42:19+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 18:42:19 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "d62c9019a23464b061eec0f59ba9689a11143eec",
+    "article_id": "c5c4b5407baba8a7face2ed0d9e6c6a14bd4b6ec",
     "source_weight": 1.0,
     "classification": {
       "label": "strike_or_retaliation",
       "strength": 0.9,
-      "reason": "Article covers a deadly Iranian drone strike in Kuwait and dispute over Army findings.",
-      "event_key": "iran drone strike kuwait dispute"
+      "reason": "US conducted a direct strike on an Iranian sea drone attempting to lay mines in the Strait of Hormuz.",
+      "event_key": "us strike on iranian sea drone hormuz"
     }
   },
   {
-    "title": "How a US strike on a school came to define a small Iranian city - CNN",
-    "summary": "How a US strike on a school came to define a small Iranian city CNN",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGpMa0ZyNGI1STZEVk15cFhWUGRqZkxLQ0R0OVBYRnJieENDM0tMbVJlenk3eWQxTWpoQ2tZSkh5dThxVHZLeHMyRkw1NHBxcWJsWGV3VVNqQXYtdC1JVFhDQkpiZjB3cUZNRW5IdDJzaXUtbENVX2ROSXV4X3VOcU9pai1xOW84eVE?oc=5",
-    "source": "CNN",
-    "published_at": "2026-12-04T05:01:15+00:00",
-    "raw_pub_date": "Fri, 04 Dec 2026 05:01:15 GMT",
+    "title": "US forces strike Iranian sea drone laying mines in Hormuz - Arab News",
+    "summary": "US forces strike Iranian sea drone laying mines in Hormuz Arab News",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVVhJU0k1WHZyeThJRy15MHN2TWVkZERXT2ptQW5EWERIa0RSV1VtT3dpZ2JiZXlEMlhRajk0dEhkaUhqYmhvNlhnRTJ2Qnk1X1V6Z01HMjF3dlh2X2MwUVVfQjdGYmRWWGxRZXIzT183YU54dWFxWVBBb1BsaGktZGVESWJYejl0bHZBcXN5dURBXzhVekVtMVNLdlZXbTJrbUdHag?oc=5",
+    "source": "Arab News",
+    "published_at": "2026-12-04T18:53:38+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 18:53:38 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "33a34153b8f3d56477058067fc116ebe9b87ab5b",
+    "article_id": "074aed2dd0bce4921fdbd047b7fb24f06befb5a9",
     "source_weight": 1.0,
     "classification": {
       "label": "strike_or_retaliation",
       "strength": 0.9,
-      "reason": "Describes a direct US strike on a school in an Iranian city—direct military action/retaliation.",
-      "event_key": "us strike on school in iran"
+      "reason": "US forces directly struck an Iranian sea drone laying mines in the Strait of Hormuz.",
+      "event_key": "us strike iran sea drone hormuz"
     }
   },
   {
-    "title": "Iran exposes limits of US air defenses, drives West Asia 'missile race': Report - thecradle.co",
-    "summary": "Iran exposes limits of US air defenses, drives West Asia 'missile race': Report thecradle.co",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0JPRHF4bl9DWkk0aWFTdzV3cmg3R2JqME5RQ3ZQZnNxeW5Rd3E2TEF1VWF3RHc0V1JsZFNYb2FvcU9BWnVCRWRCdHh6MkNkR3VCa1piWlJMLUVxLWhkYWZIckF4eXdqUnhwX01KOTYxYmppQzk1YzRIeWVTMU0wLS1yX05ZS3NEaURxUHNmRUNBbTc3Z0Y1a1kxNF9qS2JMODZwRW9OdW0?oc=5",
-    "source": "thecradle.co",
-    "published_at": "2026-12-04T13:43:26+00:00",
-    "raw_pub_date": "Fri, 04 Dec 2026 13:43:26 GMT",
+    "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists - gCaptain",
+    "summary": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists gCaptain",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXlXQUwwNTR0cUJlNEpfVUVLZS0tZldrTkVOWTRIOXpOTWVLdkZGYmM4b2ZILThKTk53U0d2aUR3VVFtc3N0cXN4dFQ3S0V6b0R2Vzd3bjNDR255Qjg1eTdxNGN4X3FrSjZ2cE8xZTFfWS1iSFhVbnA4MkkzNjdHdUpiTi1YQ3gxRkt6NTlaU0dBdFN2djZ6TQ?oc=5",
+    "source": "gCaptain",
+    "published_at": "2026-12-04T18:14:05+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 18:14:05 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "f4daf2b2ff62f59063c3fe422f2e9928da058f3e",
+    "source_weight": 1.1,
+    "classification": {
+      "label": "strike_or_retaliation",
+      "strength": 0.85,
+      "reason": "US destroyed a second Iranian mine-laying drone — direct military action in the Strait of Hormuz.",
+      "event_key": "us destroys iranian mine laying drone"
+    }
+  },
+  {
+    "title": "Russia Helping Iran Build Missiles That Could Reach US And Europe, New Reports Warn - Radio Free Europe/Radio Liberty",
+    "summary": "Russia Helping Iran Build Missiles That Could Reach US And Europe, New Reports Warn Radio Free Europe/Radio Liberty",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTS3R2di1oODJjX1Q5VV9IMlJzcno3ejhkb2VMREtGSi1HWXNYbWZkQ1lwZnNpcnh2bkoxdVl3YnB2YlhhcW9zZ3lJWTVrQdIBUEFVX3lxTE05NU01Rk1CcWE0NUhoZER1R3R1ZU93djc3X2Z0enVDNDBPYkFBaDlxUURINVdmUXUzQjFYMjdLWERDS2xPWDVGY011SU51YUdz?oc=5",
+    "source": "Radio Free Europe/Radio Liberty",
+    "published_at": "2026-12-04T17:28:28+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 17:28:28 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+missile&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "7d03c940b53f4578529c57c06ef564c47a65f4a7",
+    "article_id": "48947bad852501d6fdd11bbcb5b60aa7a7a1ecf6",
     "source_weight": 1.0,
     "classification": {
       "label": "escalation",
-      "strength": 0.75,
-      "reason": "Highlights Iran's missile capability undermining US defenses and spurring a regional arms/missile race, raising tensions.",
-      "event_key": "iran exposes us air defenses missile race"
+      "strength": 0.72,
+      "reason": "Russian help boosting Iran's long-range missile capability raises tensions and threat to US/Europe.",
+      "event_key": "russia iran missile cooperation"
     }
   }
 ]
