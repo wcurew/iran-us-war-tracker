@@ -1,206 +1,70 @@
 [
   {
-    "title": "US Congress in talks to restrict military funding against Iran - The Jerusalem Post",
-    "summary": "US Congress in talks to restrict military funding against Iran The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KRE9NZnV4dzBUSVBadTRTbzRWSXpITkEwZ010WTRiOGIwdi1XTjJyMUJvLXZlbS1KckU2ZDFkZjRpTFh6VC1ybmd3R29FandkUS11cVo3OXRoSk5TdElZ?oc=5",
-    "source": "The Jerusalem Post",
-    "published_at": "2026-12-03T21:57:23+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 21:57:23 GMT",
+    "title": "Iran-linked hackers claim US jail breach, hijacked tablets, and bomb threats - The Independent",
+    "summary": "Iran-linked hackers claim US jail breach, hijacked tablets, and bomb threats The Independent",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaWlTelJ1SDJHUXUzTFJKM1JNRHBFRDdEemtqZlNmLWFKN3NaR3dQczRodTZqNDRPeEdpemIxbUpEQlRmSVlCbkIwRmt0VUVEWWdhZlJaWnBQUzlZeUQxa3hZVVlzWFZSbGV3bDBRVFY5LWNCcDR3NDBlN3JMazhWbGRSQVF5VlF0OGJNR3FSVS00ekNUREVGTU5fdzk?oc=5",
+    "source": "The Independent",
+    "published_at": "2026-12-04T11:42:00+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 11:42:00 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "39644b62d7abafe02a26ade99ffc4f685558f08f",
-    "source_weight": 1.0,
-    "classification": {
-      "label": "deescalation_signal",
-      "strength": 0.7,
-      "reason": "Congress talks to restrict military funding signal restraint and intent to limit US military action against Iran",
-      "event_key": "us congress restrict funding iran"
-    }
-  },
-  {
-    "title": "Confidence In U.S. Military Declines Amid Iran Conflict - Talk Radio 98.3 WLAC",
-    "summary": "Confidence In U.S. Military Declines Amid Iran Conflict Talk Radio 98.3 WLAC",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS190bV9xMVYzalF4UnZTUjJiZHhUSEltNlo5OFBzMzMyLV83c1ZBeFVlYzcxamZCc213cDZLV3NEaEN3Wk80eEpQeC1MZ2dTMnBxOEI0X0Njd0ZIUGM2eXIzS2RzcFBLelo4TXZXcWJENmxPbjJsZDRsaFlwbjN4TTVIWFpPTnVSUF9FaUs2dFFqSmJCaVVTTHVjZ2tCZw?oc=5",
-    "source": "Talk Radio 98.3 WLAC",
-    "published_at": "2026-12-03T18:50:00+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 18:50:00 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "fd6ef94791d7a047ee0293bc9845709400634f4a",
-    "source_weight": 1.0,
-    "classification": {
-      "label": "irrelevant",
-      "strength": 0.8,
-      "reason": "About public confidence in the U.S. military, not reporting specific Iran‑US diplomatic or military developments.",
-      "event_key": "public confidence decline us military iran conflict"
-    }
-  },
-  {
-    "title": "Senate Democrats Seek To Restrict U.S. Iran War Funding in Continuing Resolution Talks: how 5 outlets framed it - NewsCord",
-    "summary": "Senate Democrats Seek To Restrict U.S. Iran War Funding in Continuing Resolution Talks: how 5 outlets framed it NewsCord",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb2VQdDlzM0dkQXJ4Y0FMTkJUMHhrNGpQZlVhUndZdmxZaW43Nl8wX0J3NkhHSF9VQ3lFeGhiTDVRRjRYMVM3X2xNRUJXcnVBdHRoRG5GTHJuX25DV2w0UHZxWi1XcGxub3RxZkMtNkVoNUNwVUtiV1IyS2RvelV4cTIzSl81eG42V0w4T3ZSTWpOblpWVkRaNjVjV3pBMHJqc0ZMRFhrYVIyYjdXTlRPc294VFlYSzBDT1NIcTF5U0QxRUpmV21YLXY0M1Y3ZFJpTGhMOFFhQUNBck1LcDNOYndfVWUtMkJyWVE?oc=5",
-    "source": "NewsCord",
-    "published_at": "2026-12-03T11:24:14+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 11:24:14 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "93a47ce3d06971f14bfa4bb4735e7489fe83c3cc",
-    "source_weight": 1.0,
-    "classification": {
-      "label": "deescalation_signal",
-      "strength": 0.65,
-      "reason": "Democrats pushing to limit Iran war funding signals U.S. restraint and reduces likelihood of military escalation.",
-      "event_key": "senate democrats limit iran war funding"
-    }
-  },
-  {
-    "title": "Iran has right to retaliate against US naval blockade: FM - 巴士的報",
-    "summary": "Iran has right to retaliate against US naval blockade: FM 巴士的報",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUszWGVhZTNlbmpzbkprQXhHZGtGRmR4bFk3SGpYR3hvdGZBcmhmdDFwaDVPTTIzWTJ1dVF5cjVGZzFjc0psSnNHSWFnSV9SYXhPWTBQNjEyYVlMSzJ0anNsQ05meldaQjAwZjVOb25qckpPVWpEejBxR0xEZlZraENjMG1oWUNJRktxN0Y1YnNOSk00YUdmWHN3MWxmZ3A3OEtIWkttc2N1NFFu?oc=5",
-    "source": "巴士的報",
-    "published_at": "2026-12-03T01:42:00+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 01:42:00 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+retaliation&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "4fe235ea32440617d81d7dfa4d74cad0bb4ad44c",
+    "article_id": "6be9c9f36def394cd8f444f3140017b6138cdc1b",
     "source_weight": 1.0,
     "classification": {
       "label": "escalation",
-      "strength": 0.8,
-      "reason": "Iran's FM asserts right to retaliate against a US naval blockade, a direct escalation in rhetoric.",
-      "event_key": "iran fm threat retaliation us naval blockade"
+      "strength": 0.6,
+      "reason": "Iran-linked hackers carried out hostile cyber intrusions and threats against US targets, increasing tensions without direct military strike.",
+      "event_key": "iran linked hackers us jail breach bomb threats"
     }
   },
   {
-    "title": "US soldiers' accounts contradict Army's finding that it made 'every effort' to deter Iranian strike - AP News",
-    "summary": "US soldiers' accounts contradict Army's finding that it made 'every effort' to deter Iranian strike AP News",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRWkxSGhCUEJIbkVTYkUxRmpnZmFWMktGYnZXbU40WjdfSklISG5zZWZQVzlZSjc1ZFhrZE5zSVFXUFBka2dySlRKZFR5WkZxOTd5X2VtR0M2MEppRlpSZ3l0NnhXNW5aMkxRdEFSZHFlLW5qaWdYenFNRWJEQ21iQXBfMHRneFNHaGFuWjZsYm9BdFB3bVhYLUJrNGxDb2s?oc=5",
-    "source": "AP News",
-    "published_at": "2026-12-04T00:17:00+00:00",
-    "raw_pub_date": "Fri, 04 Dec 2026 00:17:00 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "b2a7baf4721891332b351d5b9fc0796860371ad6",
-    "source_weight": 1.1,
-    "classification": {
-      "label": "strike_or_retaliation",
-      "strength": 0.75,
-      "reason": "Discusses an Iranian strike on US soldiers and disputed Army efforts to deter it.",
-      "event_key": "iran strike on us forces disputed army review"
-    }
-  },
-  {
-    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. - CNBC",
-    "summary": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. CNBC",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5",
+    "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait - CNBC",
+    "summary": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait CNBC",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sMnZJYU85MGlCSTVNRWFmcnpybGY5RUxfcFBHNGllX29hQVp1NFdXNGRTeXlIZlBmV1RNS2xyV0dyMlFnbkZLZm5lSzdORDJvdkpHYTE5LUZKbGs4bjNDcmdUNkEyY2xHVXlMMTdnX2zSAXZBVV95cUxOLTNKX2lncHIxM2R1MFJxWEpxaF9QelpIT01Ka0gycHpQeGNJRTgtSHhnQnpuWDExS0txazYwX0NBT1JMYXFvWE1lQ0VXR0d1aTJxYmRLTmlWaG9oYWwxWFZNWmpMTDRXakxiNVk2UTFUenBod2FB?oc=5",
     "source": "CNBC",
-    "published_at": "2026-12-03T11:00:01+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 11:00:01 GMT",
+    "published_at": "2026-12-04T06:57:20+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 06:57:20 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "8bf610a22554a228a6aaa935f5f7ae4a570c3df1",
-    "source_weight": 1.0,
-    "classification": {
-      "label": "strike_or_retaliation",
-      "strength": 0.8,
-      "reason": "Article reports Iran using an AI-enabled Chinese satellite to attack the U.S.",
-      "event_key": "iran ai satellite attack on us"
-    }
-  },
-  {
-    "title": "US Army probe assigns no blame over deadly Iran strike in Kuwait - Al-Monitor",
-    "summary": "US Army probe assigns no blame over deadly Iran strike in Kuwait Al-Monitor",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0xPM1BwQXFjWlprVlg2VW5xUXJXM2p1MTdGRWY3UlVwemNuSmhIS1hiQUxmYS1NbC1UNW9Nd2twaHlGUXdXVE1RNXRRellQY1hGbVJIakVzc1pvazBRYkFzMUs5SHphd1BRQ1UzZzU3WGFwMWt1SGxYa0NMTlFMVjZOcGVmMnB4ZHJYUkRXUUFveHF4S3AwQ2RrNEJDbkIycExXNENqeFdpUQ?oc=5",
-    "source": "Al-Monitor",
-    "published_at": "2026-12-03T02:06:22+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 02:06:22 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "9dbbe13037fd8b581f9e908acedaadf88d722ccc",
+    "article_id": "d62c9019a23464b061eec0f59ba9689a11143eec",
     "source_weight": 1.0,
     "classification": {
       "label": "strike_or_retaliation",
       "strength": 0.9,
-      "reason": "US Army investigation into a deadly strike carried out by Iran in Kuwait—reports on a direct military attack.",
-      "event_key": "iran strike in kuwait us probe no blame"
+      "reason": "Article covers a deadly Iranian drone strike in Kuwait and dispute over Army findings.",
+      "event_key": "iran drone strike kuwait dispute"
     }
   },
   {
-    "title": "Army investigation says Kuwait strike in opening hours of Iran war did not trigger warning - Washington Examiner",
-    "summary": "Army investigation says Kuwait strike in opening hours of Iran war did not trigger warning Washington Examiner",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUGNMY3hqcWlkX1lkeWMtdU5xOHNBcW9nZTRxMmwtSV9OSnNKVVYxLTBYSTdXdnFKOGQ2ZTFuOWpnNlg0eDZPTVBVTHlSMkRpQ093eU5BbEx3Z1FzcHVQSGVLRVdpVl94anVsOUhNMTRhZkcyUFQ2NG9YZ3ZQWmtnUDRQVm1jOXNySUZtNkFHZVJlTjl6eXNvNDZaNFBBQ0x1NlFkTktkN3I0b1I0NVViaUt6TVc5T2p6WjhTNw?oc=5",
-    "source": "Washington Examiner",
-    "published_at": "2026-12-03T19:58:23+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 19:58:23 GMT",
+    "title": "How a US strike on a school came to define a small Iranian city - CNN",
+    "summary": "How a US strike on a school came to define a small Iranian city CNN",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGpMa0ZyNGI1STZEVk15cFhWUGRqZkxLQ0R0OVBYRnJieENDM0tMbVJlenk3eWQxTWpoQ2tZSkh5dThxVHZLeHMyRkw1NHBxcWJsWGV3VVNqQXYtdC1JVFhDQkpiZjB3cUZNRW5IdDJzaXUtbENVX2ROSXV4X3VOcU9pai1xOW84eVE?oc=5",
+    "source": "CNN",
+    "published_at": "2026-12-04T05:01:15+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 05:01:15 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "80fa40cb48da1ec56988474105dfb6b371612177",
-    "source_weight": 1.0,
-    "classification": {
-      "label": "strike_or_retaliation",
-      "strength": 0.7,
-      "reason": "Army probe found a strike in Kuwait during opening of Iran war that did not trigger warning.",
-      "event_key": "kuwait strike no warning"
-    }
-  },
-  {
-    "title": "New details from investigation into Iranian drone strike that killed six U.S. soldiers in Kuwait - 5newsonline.com",
-    "summary": "New details from investigation into Iranian drone strike that killed six U.S. soldiers in Kuwait 5newsonline.com",
-    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdVI2a1psa19CUXgxbjFibVRRUTB6UG9WTFdsTUN1UTdzcS0wODN4WXFYeUR3YzFtYkt3Y1drZXNCV3JPdC0wZ1pDbWZiTFdHX3dtR0xxaFAtMjR6WF9XME5JamlCVjNVZ3NIeFRlN0ZUYmJPcjFBTmp6bExlUTFHcDBCOWY3SjhjQnBicmJkajhkSHRsbHB3T09fMjI0YUJrVFNvOEtpNDJ0UWZJVVlFcDB6VkxVa0twMHRQb0lUWExyb0FCZTJIa281czhOR1NudHBsNjFYZVlmQWk0VEI2Z0o4WkdoZVk0RC1mVXJtQUxNNUVaeVlqYndDQmlCVV9mTEJlVXRUdGZyWnZ2dnNiNkpvdXVVd2psbWtkR3JtX3ZBVEk?oc=5",
-    "source": "5newsonline.com",
-    "published_at": "2026-12-03T22:29:53+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 22:29:53 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "acff9ce66528f992a7821d2d5b47b65d1e939ca0",
+    "article_id": "33a34153b8f3d56477058067fc116ebe9b87ab5b",
     "source_weight": 1.0,
     "classification": {
       "label": "strike_or_retaliation",
       "strength": 0.9,
-      "reason": "Investigation concerns an Iranian drone strike that killed six U.S. soldiers in Kuwait—direct military attack.",
-      "event_key": "iran drone strike kills us soldiers kuwait"
+      "reason": "Describes a direct US strike on a school in an Iranian city—direct military action/retaliation.",
+      "event_key": "us strike on school in iran"
     }
   },
   {
-    "title": "Iran Announces Move to the Third Phase of Breaking the US Naval Blockade: Anti-Ship Missiles, Radar Targeting, and Calculations to Oust Netanyahu - Howl.Link",
-    "summary": "Iran Announces Move to the Third Phase of Breaking the US Naval Blockade: Anti-Ship Missiles, Radar Targeting, and Calculations to Oust Netanyahu Howl.Link",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWUk5ZanN1TWlVRHV6NnF0Tmp0d19pdHlVWmMtY2xiemZyLW9Oa0xqZ1VnODNvbGdfdXAw?oc=5",
-    "source": "Howl.Link",
-    "published_at": "2026-12-03T19:41:15+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 19:41:15 GMT",
+    "title": "Iran exposes limits of US air defenses, drives West Asia 'missile race': Report - thecradle.co",
+    "summary": "Iran exposes limits of US air defenses, drives West Asia 'missile race': Report thecradle.co",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0JPRHF4bl9DWkk0aWFTdzV3cmg3R2JqME5RQ3ZQZnNxeW5Rd3E2TEF1VWF3RHc0V1JsZFNYb2FvcU9BWnVCRWRCdHh6MkNkR3VCa1piWlJMLUVxLWhkYWZIckF4eXdqUnhwX01KOTYxYmppQzk1YzRIeWVTMU0wLS1yX05ZS3NEaURxUHNmRUNBbTc3Z0Y1a1kxNF9qS2JMODZwRW9OdW0?oc=5",
+    "source": "thecradle.co",
+    "published_at": "2026-12-04T13:43:26+00:00",
+    "raw_pub_date": "Fri, 04 Dec 2026 13:43:26 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+missile&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "57d238815e4b1c46a3cb722c98d76a628c55734c",
+    "article_id": "7d03c940b53f4578529c57c06ef564c47a65f4a7",
     "source_weight": 1.0,
     "classification": {
       "label": "escalation",
-      "strength": 0.8,
-      "reason": "Iran announced moving to a more aggressive naval phase with anti-ship missiles and targeting against a US naval blockade.",
-      "event_key": "iran third phase naval blockade announcement"
-    }
-  },
-  {
-    "title": "Israel's Katz Accuses Iran Of Developing Chemical Missile Warheads, Calls For US Cooperation - The Times of India",
-    "summary": "Israel's Katz Accuses Iran Of Developing Chemical Missile Warheads, Calls For US Cooperation The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVTgyTllqOEh1QmphaGtxNldfc2xnQnlnbGVIVXVvajZSTGRmcXRFQTdxSUpqbXdMbHZzajNiTmlDZHh2bzhCelB4Q1M1Y1lIb21jUlFKQk9nM0dLeUlRV0FKN2lBZTducHlkTm5aT0xMeUtwcDFWdFBVbFJId2tvUDE4VHVoLUhIb3ZleHhfQ0lNVWRBNjNWYnVKbm1wbWY1VVlnbnJRQkoweHg2NnlONzdvZkh0Tk5QOHdJX3VvTFI5RHFCaHoxQUJpRnJ5WnJHbG5ZVDR3QmFVM0xjellHTE9LZFh4cGlONm91Ny1jRVVyZUJBRHROYV9XdW9OTjZk0gGGAkFVX3lxTE51VVhfUEZoOHd1Y0V0aHlYZERxSUU2eWN5NWJLbEZzTDhYc1FrbmhUX1hkX05JRVQtU0lBQXhQQUFYOXhSUVdPRHZEQXVKZjh5X3pZM0hPOThac2FqRXRiUGFRS3V2Q29tTVhOM1lBRzRDb3R5MFVGR19pTjNoYlZQNm1qenVTTU43RnBnTXpyN3RMRy1iWFlnM1FTYlI0SHIwSVZFUkF4MVBoNzNaRXdNamNfQURVV0tVMmlOb1Zlbzl6NkNMTGxRZ1pBTlRkc2x5VFhmcjlJVi1EU1JZUWNpMEV2NTlRbVhRLUQ1T21GZUdPV0V1Q192ZkVHRUVtanh5QU9sN0E?oc=5",
-    "source": "The Times of India",
-    "published_at": "2026-12-03T23:53:03+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 23:53:03 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+missile&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "0b5e8fb79b28328e0762f8496f02adcf93f01655",
-    "source_weight": 1.0,
-    "classification": {
-      "label": "escalation",
-      "strength": 0.6,
-      "reason": "Israeli minister's public accusation and call for US cooperation raises tensions and constitutes hostile rhetoric.",
-      "event_key": "israel katz chemical warhead accusation"
-    }
-  },
-  {
-    "title": "US issues new security alerts for Saudi Arabia, Kuwait, Bahrain over Houthi, Iran threats - Anadolu Ajansı",
-    "summary": "US issues new security alerts for Saudi Arabia, Kuwait, Bahrain over Houthi, Iran threats Anadolu Ajansı",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbFQwTEp6UWFyejVaWTV1bWE2X3FnN24yLUo3R1JoVFVBRDJrMDVEdngtaFduNzd6UURuRExyQVZTckRpZlZOM3MyZXpOYm5mWXdBaWhuZ3E4ZUJmRm1DZmJ6ZlVWWjFhWG9RcXhtdHpfY21YM1FLdjczVWJtbTRUXzZtMjVSUzZxTFJhVFlpaW1lbDAzMWV2TjJQTG81dkt2d2RnNE16TlIyeVVrbmFCUDV1WW9TUUk1OUpYRmFzak1QbFFjY1p5cUc3dw?oc=5",
-    "source": "Anadolu Ajansı",
-    "published_at": "2026-12-03T08:38:49+00:00",
-    "raw_pub_date": "Thu, 03 Dec 2026 08:38:49 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+warning&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "9da2ddf246da91811a7cce1b96dc5f8d543d8c88",
-    "source_weight": 1.0,
-    "classification": {
-      "label": "proxy_escalation",
-      "strength": 0.6,
-      "reason": "US warnings tied to Houthi/Iran threats indicate proxy-driven escalation and regional tension.",
-      "event_key": "us security alerts houthi iran threats"
+      "strength": 0.75,
+      "reason": "Highlights Iran's missile capability undermining US defenses and spurring a regional arms/missile race, raising tensions.",
+      "event_key": "iran exposes us air defenses missile race"
     }
   }
 ]
