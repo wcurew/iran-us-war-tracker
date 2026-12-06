@@ -1,15 +1,16 @@
 {
-  "started_at_utc": "2026-12-06T05:46:40+00:00",
+  "started_at_utc": "2026-12-06T15:13:43+00:00",
   "openai_model": "gpt-5-mini",
-  "window_start_utc": "2026-12-05T23:49:41.099206+00:00",
-  "window_end_utc": "2026-12-06T05:46:40.640818+00:00",
+  "window_start_utc": "2026-12-06T05:46:40.640818+00:00",
+  "window_end_utc": "2026-12-06T15:13:43.004775+00:00",
   "steps": {
-    "raw_fetched": 0,
-    "time_filtered": 0,
-    "keyword_filtered": 0,
-    "deduped": 0,
-    "after_seen_filter": 0
+    "raw_fetched": 360,
+    "time_filtered": 20,
+    "keyword_filtered": 7,
+    "deduped": 7,
+    "after_seen_filter": 7,
+    "classified": 7
   },
-  "finished_at_utc": "2026-12-06T05:48:19+00:00",
-  "summary": "이번 실행 구간에는 새로 올라온 관련 기사가 거의 없었다."
+  "finished_at_utc": "2026-12-06T15:14:24+00:00",
+  "summary": "직접 충돌은 아니어도 대리세력 관련 확전 신호가 이어진다. 중립보다 경계가 맞다."
 }
