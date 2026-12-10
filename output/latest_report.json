@@ -1,36 +1,36 @@
 {
-  "date_utc": "2026-12-09",
-  "generated_at_utc": "2026-12-09T09:37:06+00:00",
-  "window_start_utc": "2026-12-08T23:04:43.499523+00:00",
-  "window_end_utc": "2026-12-09T09:36:07.958357+00:00",
-  "total_articles_classified": 7,
-  "relevant_articles": 7,
-  "negotiation_count": 0,
+  "date_utc": "2026-12-10",
+  "generated_at_utc": "2026-12-10T02:23:10+00:00",
+  "window_start_utc": "2026-12-09T09:36:07.958357+00:00",
+  "window_end_utc": "2026-12-10T02:22:03.259708+00:00",
+  "total_articles_classified": 11,
+  "relevant_articles": 11,
+  "negotiation_count": 2,
   "ceasefire_count": 1,
   "deescalation_count": 0,
-  "escalation_count": 2,
-  "proxy_escalation_count": 3,
-  "strike_count": 1,
+  "escalation_count": 8,
+  "proxy_escalation_count": 0,
+  "strike_count": 0,
   "irrelevant_count": 0,
-  "negotiation_ratio": 0.1429,
-  "war_ratio": 0.8571,
-  "avg_strength": 0.7357,
+  "negotiation_ratio": 0.2727,
+  "war_ratio": 0.7273,
+  "avg_strength": 0.7091,
   "median_strength": 0.8,
-  "avg_positive_strength": 0.85,
-  "avg_negative_strength": 0.7167,
-  "avg_source_weight": 1.0,
-  "article_raw_score": 7.0148,
-  "event_raw_score": 6.4751,
-  "batch_raw_score": 6.4851,
-  "war_batch_score": 63.51,
-  "negotiation_events": 0,
+  "avg_positive_strength": 0.75,
+  "avg_negative_strength": 0.6937,
+  "avg_source_weight": 0.9955,
+  "article_raw_score": 4.6137,
+  "event_raw_score": 4.4564,
+  "batch_raw_score": 4.4537,
+  "war_batch_score": 59.28,
+  "negotiation_events": 2,
   "ceasefire_events": 1,
   "deescalation_events": 0,
-  "escalation_events": 2,
-  "proxy_events": 3,
-  "strike_events": 1,
-  "war_smoothed_score": 62.89,
-  "trend_delta": 3.51,
+  "escalation_events": 8,
+  "proxy_events": 0,
+  "strike_events": 0,
+  "war_smoothed_score": 60.37,
+  "trend_delta": 0.01,
   "trend_label": "flat",
   "trend_label_ko": "보합",
   "oil_signal": "강세",
@@ -38,85 +38,94 @@
   "airline_signal": "부담",
   "equity_signal": "리스크오프",
   "gold_dollar_signal": "선호",
-  "alert_message": "대리세력 확전 신호 증가",
-  "summary_ko": "직접 충돌은 아니어도 대리세력 관련 확전 신호가 이어진다. 중립보다 경계가 맞다.",
-  "top_negotiation_articles": [],
-  "top_ceasefire_articles": [
+  "alert_message": "특이 경보 없음",
+  "summary_ko": "아직 긴장 상태가 우세하다. 다만 즉각적 확전 여부는 추가 기사 확인이 필요하다.",
+  "top_negotiation_articles": [
     {
-      "title": "Oil Prices Ease as Mediators Propose US-Iran Ceasefire - EnergyNow",
-      "source": "EnergyNow",
-      "published_at": "2026-12-08T23:40:04+00:00",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWmYtek9OaUU1VXJaV2JHRWVGN2stRGY4aHFtcUtJYWo1bFA0NnJFOTEwb3lpcDlxS04yYnJxUEhnSUl5SEZiUjI4QWZVaGQyLXRqajhJbUJqNWQ1OXEwUkVXa1E5M0lsNlBXR0h1U0E5R2Q1ZmNkdm1wRk9TRk4wTFQ1TnEwelhqa0Z4SzVhT1hvVnFqMmNjM29xSG5EMENHbGhFQ18xX2FLWndoNGJpeEZR?oc=5",
+      "title": "Iraq proposes regional diplomatic initiative for talks with Iranian, US leaders - A News",
+      "source": "A News",
+      "published_at": "2026-12-09T13:21:08+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGtkMllRdWxKNl9OQnF2a3NHbTVNT1U0SXVXRjI3YUVfdXpLWWtob2xOWkdkc0xTODdfMGsyVGVYNHo2aWR4NEJCM1g0dnA3ejhPT2pkTjYyakd3S2lLT1ZTRFB5M3VZSHRuM25pSWNjd2tWZ0RLTnlmRWdvM2tvSkxxVFFXSkRSbm0xX0YydU9ZZkpHem1RV1ROUUU2dktEN0pNUDNkbUtFc1hNRk4zRVJ6LUR2LWJIYVIwbVBmempSak1E?oc=5",
       "strength": 0.85,
       "source_weight": 1.0,
-      "reason": "Mediators have proposed a ceasefire between the US and Iran, aiming to pause hostilities.",
-      "event_key": "mediators propose us iran ceasefire"
+      "reason": "Iraq proposing a regional diplomatic initiative to bring Iranian and US leaders into talks.",
+      "event_key": "iraq proposes regional talks iran us"
+    },
+    {
+      "title": "Iraq proposes diplomatic initiative for talks with Iran, US to undo status quo - TRT World",
+      "source": "TRT World",
+      "published_at": "2026-12-09T12:57:13+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KVkt2SzZkVXB4U21la3dTMjdBMUc3czRmcUVvSGxrQWtnZWVIajdPNVZEalBoTHZZbExrQzZVbTBQajRBd3E4ZWx0a0ZpdGhVcGZ2TEpzWkk?oc=5",
+      "strength": 0.8,
+      "source_weight": 1.0,
+      "reason": "Iraq proposing diplomatic initiative for talks between Iran and the US indicates mediation and negotiation efforts.",
+      "event_key": "iraq proposes diplomatic talks iran us"
+    }
+  ],
+  "top_ceasefire_articles": [
+    {
+      "title": "Pence calls halt to US military campaign against Iran a 'mystery' - Iran International",
+      "source": "Iran International",
+      "published_at": "2026-12-09T17:11:05+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uckZDYzRyY3QxUjR3c1U4a25wb0FzbUoydFFJVzI4Z3NObE1OZ1A4UjB4MGIxYUxrYzFpOTlMbWFiM0dOQzZPTkRSRmw?oc=5",
+      "strength": 0.6,
+      "source_weight": 1.0,
+      "reason": "Reports the US halted a military campaign against Iran; Pence criticizes that pause.",
+      "event_key": "us halt military campaign against iran"
     }
   ],
   "top_escalation_articles": [
     {
-      "title": "Israel on alert over Iran as US budget crisis threatens defense preparedness - The Jerusalem Post",
+      "title": "US Intelligence Chief Warns of Iranian Assassination Plots as Surveillance Law Not Renewed - The Diplomatic Insight",
+      "source": "The Diplomatic Insight",
+      "published_at": "2026-12-09T11:39:10+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQblk3eG1GcDllU2tVMzRLaW1ubkVhNzhqNlBuRGliM0d5c0dwelBWTUtvT1R6ZXBRV2dIVmc5V094Yi0wcUtvRm5UQ3RScUhsZHE5WENnVTNoUzNvdVROYnlia2IxZ0tDdG5kS2JkT3dZREhHSzA3aDZrUno2aTlEODUyeDVHcXVRREdCdERRcERwSDBhWjNv?oc=5",
+      "strength": 0.8,
+      "source_weight": 1.0,
+      "reason": "US intelligence warning of Iranian assassination plots signals heightened threats and rising tensions.",
+      "event_key": "intel warning iran assassination plots"
+    },
+    {
+      "title": "Trump hints at possible US strike on Iran nuclear site - Egyptian Gazette",
+      "source": "Egyptian Gazette",
+      "published_at": "2026-12-10T00:55:50+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjJ3UmxXZ0w3SzJFaExscllmVG9pbjJiT2swcERtb2JaSHFST0JFLXotejlzajNxRUZoV2lRdFJmLW1PNGtsd0pITXBFVW1MQ1VFMi02VHBLUlhvQmF0NHJicURfOHJIVUM2VC1XTzRrTWxDT1hpWFljSV9KcEx6V0hfTExvc2RGb2o1RlhEblBYU0xl?oc=5",
+      "strength": 0.8,
+      "source_weight": 1.0,
+      "reason": "President hints at possible strike on Iran nuclear site, signaling increased tensions and threat of military action.",
+      "event_key": "us hint strike on iran nuclear site"
+    },
+    {
+      "title": "Trump suggests possible new US strike on Iran’s nuclear program — Jerusalem Post - UA.NEWS",
+      "source": "UA.NEWS",
+      "published_at": "2026-12-09T23:01:53+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT3FQemFlbFdpNllVaFVOYUdnVFQ2Q3ZLa1djb1RkQ0xDZzBCbVNLNndJdGRjUGl4ZElWWklZX25tYW84Ujc3THZLejRmVFZFaGk2Y1dreUZsU2d3S0doeUY3MElld0xMaEpkRWExZ2FmZEs3dUpja2FfNS1ibklscW1GbTdOUmdyNkpibzEzWXh6Tk04WHZCWXVRSlVoQVp6UWRQWXNkLUw?oc=5",
+      "strength": 0.8,
+      "source_weight": 1.0,
+      "reason": "US ex-president suggests possible strike on Iran nuclear program, signaling increased tensions.",
+      "event_key": "trump suggests us strike iran nuclear"
+    },
+    {
+      "title": "Iran threatens to attack US data centers in region if war restarts - Data Center Dynamics",
+      "source": "Data Center Dynamics",
+      "published_at": "2026-12-09T10:55:55+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFhVV3Rmd0xOY2YyZFZCaDJxV05Wejh0Q2RyUk13Zkk3aEV0akh1NWcxRU5PcHRjc2ZydHNhcU5CaXFnZU14bGE4djBGVzY2VVVYNEtneGJZVEdNQm9Zc3FkQ1Z0T0VCSEdJcTRydUJDQnlkdGJEOWxwVy1CbDc3ZTFxb3ZwMHRHZEV2M05GOVFaQkdKdTlaTXhlY0djbFhZT09ETW5LdnJXbmw4NG5r?oc=5",
+      "strength": 0.8,
+      "source_weight": 1.0,
+      "reason": "Iran explicitly threatens attacks on US regional data centers, signaling escalatory rhetoric and potential strikes.",
+      "event_key": "iran threat us data centers"
+    },
+    {
+      "title": "Donald Trump says US could continue Iran strikes at Hanukkah reception - The Jerusalem Post",
       "source": "The Jerusalem Post",
-      "published_at": "2026-12-09T07:38:43+00:00",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1TWR2anNweHRFb3hTSHBpNFk3ZGhMbW5LUDhzX3pucERkMTg4cTlycF9ybFZaR09EQm9BajIyOE10eFEzWFpFcTZ6SmZfbGRaM3paalp2T0dOZEt2cFFPRU9VZm9IWUstcG1KUmR3?oc=5",
-      "strength": 0.65,
+      "published_at": "2026-12-09T22:12:26+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GSTlYdmJRNVJhbU5qS08tQkc2a3BMelBsNzJ5TnNsMmpCam4xUEFydm96a3phRktrOFh4eGRWYlFUUXZvWG8xczVRYXMweUJpMER4V0pqRWVPdHFqSW04?oc=5",
+      "strength": 0.7,
       "source_weight": 1.0,
-      "reason": "Israel on alert over Iran and US budget-driven reduced defense preparedness indicates rising tensions and increased escalation risk.",
-      "event_key": "israel alert over iran us budget impact"
-    },
-    {
-      "title": "‘America's Hand Is Weaker?’: U.S. Senator Grilled Over Iran’s Trump Assault Amid Govt Shutdown Talks - The Times of India",
-      "source": "The Times of India",
-      "published_at": "2026-12-08T23:40:01+00:00",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZjZSWWlCRGZ3U3lsMmZtaXdjVHk1NDdmaURsMjdkTTJ3TGRyVTJ2WE83TUg3RWMzb0VxYkU5ZUJ6THA0UDNySnMwb21IQXRtTXFfY0VzU0JlWVpYUjJLX0RRYzRubkVsSUVhRnpWR08xMkZxUXRQQ2VWMFFMRWRDMFJFN0dydFdzZTR6bVVXemdjYW9iVW5rWGQ1OTdkckxyVHRZT3FndVFIaURZdlBmUjJYZjBKTjJiS053NjlPZGNjbFp0OXREVFI3SmNuQUFtXzZ5bHp1U3ZoZlJ3Z0x0MzFwZS1ZZDBfNzl0QTZ6MFhQandudkxEZkV5MXNtcFl5SWpFbNIBigJBVV95cUxOa0RDc2RaRE43XzQ1VjVYd3p5QUpRVDVfR0gyRjFuczNtRllMeFZoazdvVjZXNWphWWNSZlRqczFFRjF0bnZYeWFOa2xmUjFCM28ybm83cDkyWXN4cDYzaHRDWHR4SkNZdER4SFoyTWUyc1NHNWxUSURXUDZrSTZ3Y2NZSlhZUWFnOFMycGduQW16dTI2c2xxTUhIeUlMRFpjc3htLXZFUEtNTE1aWThUb1FyNTJaN1pKOVZHY0JKdE9KRWd3OUNfSUJrNjdQb291SDVVaWVROTVOamlZUG5jYWxUTTFuNmRlbVdPNjBfaVRfXzRhQjBhb1Y1UGVrSTRCbGZUa1J2WFhDdw?oc=5",
-      "strength": 0.3,
-      "source_weight": 1.0,
-      "reason": "Political grilling and criticism indicate rising tensions and hostile rhetoric, not direct military action or diplomacy.",
-      "event_key": "senator grilled on iran assault response"
+      "reason": "Public statement threatening continued strikes elevates tensions and signals escalation rather than actual strikes or diplomacy.",
+      "event_key": "trump threat continue iran strikes"
     }
   ],
-  "top_proxy_articles": [
-    {
-      "title": "US War on Iran, Day 286: Houthis Strike Towers in Saudi Capital Riyadh - EA WorldView",
-      "source": "EA WorldView",
-      "published_at": "2026-12-09T06:46:57+00:00",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdDRjeWpLRTBCVVN5T1BLREczZ2VkTmtRWlFsYmRjbHN2ZExoaGdpUUhHd3cta0hsRkRfV05BU0V1cWxyZm9Oc1lwaDJFUmVTNjA4dFB5MThQWjF3MjJDMkdXVVl4LVVhVjlTcG5uUE41REo1cG9jdTZHNzNBSEpmZmxxSlIwZlFGaG4wcGxTUUtpamd3aFRSTTZkb0hXUzIx?oc=5",
-      "strength": 0.9,
-      "source_weight": 1.0,
-      "reason": "Houthi attack on Riyadh is an Iran-backed proxy strike escalating regional Iran-US tensions.",
-      "event_key": "houthi strike riyadh"
-    },
-    {
-      "title": "Houthi Missile Strikes Riyadh Landmark Tower, Injuring 13; U.S. Tightens Iran Oil Sanctions in Parallel - BigGo Finance",
-      "source": "BigGo Finance",
-      "published_at": "2026-12-09T07:25:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQS3RtRG5JTE5wUk9yRmNscVZEZEprdWJQeHZremIyUUQzOUZpcTlGamRWU3BjNWJETnIwSVRnTjNtUnpNQndCMnpuckQzOG9wWW9fVFhDc2hrWjZTU0FTQTJtcnItUnhZX3YzcEVNcnF0dGQ3NlE?oc=5",
-      "strength": 0.85,
-      "source_weight": 1.0,
-      "reason": "Houthi (Iran-backed proxy) missile strike on Riyadh injures civilians; parallels US sanctions tightening.",
-      "event_key": "houthi missile riyadh injuries"
-    },
-    {
-      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions - CNBC",
-      "source": "CNBC",
-      "published_at": "2026-12-09T06:24:15+00:00",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOdVlDVFJmSWMwblZfQkFUcENjMmdNdHNac0ZOYmJrNS1ScWhyMHRhSGxKTkJGRlQyOXJaVVlXZ1YyTkd6RU5INnhPSUQ5TDJITE1DaFBCQ3dWUlEtR210OUluRExTaFV1ZHRnbHdjNNIBdEFVX3lxTE1qUGQ3MkVrOTk4aVVxVDU2b0lUM0hud3ZpeW5wbWNCRFVvUHlyWmw1d2dObE8xQU9kb19KS1FNbTE2TDRnMEVPbDI2Q3dqdDZELTZZVkhBR0FDQm01MmJFWWhoNTAzU3djTHN6Z3Fkbk9BNDN2?oc=5",
-      "strength": 0.8,
-      "source_weight": 1.0,
-      "reason": "Houthi attack on Riyadh is an Iran-backed proxy strike increasing tensions; linked to sanctions context.",
-      "event_key": "houthi strike riyadh injuries"
-    }
-  ],
-  "top_strike_articles": [
-    {
-      "title": "Iran attacks Gulf tankers, US tightens sanctions: Five reasons why ending the war is proving so difficult - Gulf News",
-      "source": "Gulf News",
-      "published_at": "2026-12-09T01:37:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbFQ0TV96eWhraUlPUUIxbm81OGNIb1NEbjFteHpPZU1QVWNwWEtfUzZQd1dibVlKRFlUU25tVk5kTVV2MXZaVmdodnN3ckNrc2JGZ2hJeUdhY29Obno4LW5mZEdSdFRZVzdKVUMyWVZfRDNfX05hM3ZvZE1oODFUOTdfQkdPVXl2SldxbjdFdjd5Y21qek4xWUhTdUttNkxSWmx3NDhjV1I3UWZxMTR6N05uQWJpSDJkTVRXTjVwVTJXMkI5X3drdVczY084Qm5nZEgwZHMxTjRCRWk3QlM5StIB8wFBVV95cUxQNFVCZDFkRXpNQUg3cHYtMGpXTXNfb0dfcnRMUU05cUF0dDltYjZtZEZvdmVseDZQSzdDRC1RRUUtS3lfZ2Npd090TERQRDlIdXdNSWhkU0t6Q0M0LUg5clpxa3hBX3UzNEJlLTFpWVhMX1RBMmRZSV9MSFVrbG45V2Q3aDEwdE9RWkgwNy1TWXdTOVpkRmR0bGJPUTFQSmN1RzB0cHdlT3J0QWZqNmw1ajBfUTI5QjdHQ21meXUzMS1fV3F0UHM2RGVTRllDbUVrN2hZS2xmRlN6NDFRT29LOER3VjFBVEpFdTdld05kdGZvTkE?oc=5",
-      "strength": 0.8,
-      "source_weight": 1.0,
-      "reason": "Reports of Iranian attacks on Gulf tankers plus US sanctions indicate direct attacks and punitive escalation.",
-      "event_key": "iran attacks gulf tankers us sanctions"
-    }
-  ]
+  "top_proxy_articles": [],
+  "top_strike_articles": []
 }
