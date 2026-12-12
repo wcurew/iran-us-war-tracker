@@ -1,121 +1,257 @@
 [
   {
-    "title": "Iranian attack that killed U.S. soldiers wounded more than previously known - The Washington Post",
-    "summary": "Iranian attack that killed U.S. soldiers wounded more than previously known The Washington Post",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbmU4eUpKZEdCRE1XVFdkNFNUanVfS0pyLS1PYm5sNW5KNThPQnV6Z3NQMjNNZ2xtOFN4RjhVSTJLWVFSMnpCc2Q4cUR1c3hsLWtBZEFNTk9ibXlWMnYtNlNUbkd4WkQxSzRLQnFKZjJIckxGcUlHQTVjRVFwbFBxc3pQRXBtelJJNkZUTk90NVhYSFVIZTI1YzZza21sQmZzSXBoRFhwOWMzeDVaRXNMSFlaM0stdFhUYl9scnlYaFhpODg3MGdDSGVUa2FXdWxYZWFn?oc=5",
-    "source": "The Washington Post",
-    "published_at": "2026-12-11T06:10:08+00:00",
-    "raw_pub_date": "Fri, 11 Dec 2026 06:10:08 GMT",
+    "title": "AP breaks news on the Army investigation into the deadliest attack on US troops during the Iran war - www.ap.org",
+    "summary": "AP breaks news on the Army investigation into the deadliest attack on US troops during the Iran war www.ap.org",
+    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdERwRzBZZGI4eXExMkRqSElfLWc1VlBveldFTlhKdk05SmZnVEdxU2dndFhoWXBEZ0d0QUFBTlY4a1JCTzVoWTJKbGRISUo4ZWdqX2FlUEw2RXd4RFpBYTZ4bk95VUpRTFVQRDVVQVZMeThwUTlYN1pIWHVoaHNabDctVGpvSmlfOEZvZHBNOGFTekpfc0dvYVJqNmJXcW5RZ2dtS3R4TUNLSjBjYzM2TGhzMm1YeEt5aktHNmZSb0c2UHUzOTNzTGVhWGxJdjJuRGpkVGpUN1ZVVDhJNEgtU3NQbkp2TTBLZm5IWEJjNkprNnpuX29qRGktMUQ1T3lCQlRZVEd3?oc=5",
+    "source": "www.ap.org",
+    "published_at": "2026-12-11T14:09:32+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 14:09:32 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "1dfd6c412a5766187a348190a14ec97deead8232",
-    "source_weight": 1.0,
+    "article_id": "d85b172dfa94a82b0bc9e821b2c7eabfbbf58e16",
+    "source_weight": 1.1,
     "classification": {
-      "label": "strike_or_retaliation",
-      "strength": 0.8,
-      "reason": "Reports an Iranian attack that killed U.S. soldiers and wounded more than previously reported.",
-      "event_key": "iranian attack killed us soldiers"
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "ap breaks news on the army investigation into the deadliest attack on us troops "
     }
   },
   {
-    "title": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers - NPR",
-    "summary": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers NPR",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLUtBNDlsMkNjUWltTzNUQzFNUVpjNXBBejc2NWdydHRyeTdDSDFvTk5OWldOTWJKNF9SY0Q4bksxb29hUndVWTl4NkdLWC1DUGEtUjNFdkdBVmhkX3FnLTNINHNGaHBYZWp5TV9aRFEtRGZiUGMxWmRmMDVydFNkcEtMVjlkVnBIVFhOTFVFeDFGbllGZk5INmVicXVaV3VCSHFXUzVPci1IQ2xicm40OGNZRy1LdlFnUzRxS0E3Y21nRVlh?oc=5",
-    "source": "NPR",
-    "published_at": "2026-12-10T23:03:18+00:00",
-    "raw_pub_date": "Thu, 10 Dec 2026 23:03:18 GMT",
+    "title": "Casualty count increases from Iran's drone attack on US base in Kuwait that killed six - report - The Jerusalem Post",
+    "summary": "Casualty count increases from Iran's drone attack on US base in Kuwait that killed six - report The Jerusalem Post",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UcXpBdnVXaDYxYUdyMmoweko5WXRDMUNwMC1XYW1nMjBqMXp3b1ZOa1U1M29DUUZTMWtZd21WXzA2andIRDA5eHg4QmlPSHpMZEJMR1RZTmw4REdf?oc=5",
+    "source": "The Jerusalem Post",
+    "published_at": "2026-12-11T15:46:33+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 15:46:33 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "a6e7049ef1e6863e9c722d59bc839ec754ed11cb",
+    "article_id": "bebbb32ce671b810ca439e1e9ed0a0d05827d31a",
     "source_weight": 1.0,
     "classification": {
-      "label": "strike_or_retaliation",
-      "strength": 0.9,
-      "reason": "Article centers on an Iranian attack that killed six U.S. soldiers and ensuing congressional scrutiny.",
-      "event_key": "iran attack kills 6 us soldiers"
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "casualty count increases from iran s drone attack on us base in kuwait that kill"
     }
   },
   {
-    "title": "Iran's Army spokesman says possibility of new US attack cannot be ruled out - chinadailyhk",
-    "summary": "Iran's Army spokesman says possibility of new US attack cannot be ruled out chinadailyhk",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RNTAwb2pZdHozMzRJZHgtY2ItZ2tZNVk1b0h2aERXTlVxMThieFlxNXFQSmhrODBCd3BlLXJYVGViRGFXQ2xUYm10b19ORUxwVy04b1VwWjI?oc=5",
-    "source": "chinadailyhk",
-    "published_at": "2026-12-11T02:50:20+00:00",
-    "raw_pub_date": "Fri, 11 Dec 2026 02:50:20 GMT",
+    "title": "Rep. Dan Meuser Tells American Reporter to 'Drop Dead' and 'Do Society A Favor' When Questioned About U.S. Strike on Iranian School - PoliticsPA",
+    "summary": "Rep. Dan Meuser Tells American Reporter to 'Drop Dead' and 'Do Society A Favor' When Questioned About U.S. Strike on Iranian School PoliticsPA",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcWM0bnVFVldXRC16VkNpLVJqVC1qZk9YSzBPZ0pZcUdNaGhWUHJqTXFJTTNtVW9HaElfYTBYUk1Rb3dPRndxeUdfRUdZNXNlaDFnMF9KQkhlNDFINWpObHhUREhXZzFZTHlYWXlfR19xelFJNlkzRzEwYWhKR2N0TTU2UXg1NHVvSmtORlI0MXZGdmo0VTE4amx2aFpiWC16MkY0ZXlDTHRlZ3VKOFloWVI3V0lReVBrVWI4YXRISGpMTm41TE1yV1ZRWV9tc1lkcENwX2JUM2dFVkM3VTlFWGE5S0pZN2ZtZ3VQcQ?oc=5",
+    "source": "PoliticsPA",
+    "published_at": "2026-12-11T19:52:48+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 19:52:48 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "03af20c5fb2a2c889feb574fcdaf5635c1a6b89b",
+    "article_id": "dfb9d85985196be5ea39a4f1ca513192642a34f5",
     "source_weight": 1.0,
     "classification": {
-      "label": "escalation",
-      "strength": 0.7,
-      "reason": "Iran military spokesman warning a new US attack 'cannot be ruled out' constitutes a threat and rising tensions.",
-      "event_key": "iran army warns possible us attack"
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "rep dan meuser tells american reporter to drop dead and do society a favor when "
     }
   },
   {
-    "title": "Iran Marches Toward Developing Nuclear Missile That Could Hit US - Newsweek | Newsweek coverage analysed - NewsCord",
-    "summary": "Iran Marches Toward Developing Nuclear Missile That Could Hit US - Newsweek | Newsweek coverage analysed NewsCord",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1UDl4ZUs0bl9vTTl0ZVB1MzRBSFhzVXZxa3diVndzLUVJa1Q3VGRwWHF6c3E1OGk4Uzd0WnV3RWR3RThlXzlnOFhfMVcyY093cGxKNlhuejlBZWl4QVo5NXc2T3dyVzJlU0lMeUQ3ZkZUdXZhVllTdy1tWVVoVk0?oc=5",
-    "source": "NewsCord",
-    "published_at": "2026-12-10T19:04:30+00:00",
-    "raw_pub_date": "Thu, 10 Dec 2026 19:04:30 GMT",
+    "title": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report - Middle East Monitor",
+    "summary": "43 US troops wounded in Iran attack in Kuwait, more than previously reported: Report Middle East Monitor",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVHVKU1ppVVZzS2hKWWJSdFBhZXB0WFVkZTNjQVBVOWl5V2JDMVJlWlB6VGhKV2NPYjNEYVdseFlNS2JOTUpIRnJucGV0SDVuSTRtRW5XZEtIWHVDMFFXQnAyZ1B5YnhtRVNJYXFISmQ5VUhVakI4OUg2SEVSaDhpcG9XWE1iak5JMHNWd05VYzdhR0d6MF94dDRZeVdYeGprMzZkVU9HcWZteW5Gb1RHY2lFa0kyeHBxWlVSRldPOWhWWlgz0gHKAUFVX3lxTE0wRjhHaUxJQmdnbzdLRE4xZktqbExveFlWck1VQmMwbG1PUFlMNHI5MXFsTEJhWG1zRFVaSllQdk9NclFvZlQ5di1ETUFzZjVEZFhZNm8wanR3VUJrYUh4OTNPNHk0dWp0YUFqRS0xTVNXMDNWVV8yWEEzRm1NVnFUZkhHS05waGFEYkI0V0h2QXo2cU1NNVZZR0ZWOGV1R2ZLZDl6cV9Jb3BoRUF2eFJNNWFsZGQ0Smo5YkI4cTVmRzJIYmdLUGhBbmc?oc=5",
+    "source": "Middle East Monitor",
+    "published_at": "2026-12-11T11:14:00+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 11:14:00 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+strike&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "81326703d02d3fe601ddc992027db3453305a9fa",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "43 us troops wounded in iran attack in kuwait more than previously reported repo"
+    }
+  },
+  {
+    "title": "Larijani: Iran's Missiles Can Already Reach US Bases in Europe - - WANA News Agency",
+    "summary": "Larijani: Iran's Missiles Can Already Reach US Bases in Europe - WANA News Agency",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcjg0MVRoU0JuSTFmd2pndzFyQktKX0FOUzVrXzM2MjRqcTZVeTJhajhjZGh5eGdkZ0dtOXpUZUdmMm5TRUN2d3FfQW9GR0RNR294MkpXYlV5dGttVFcwQ1VhblltV08tUXZ2a090b0NLbXdLeGpnU195NXVrdlZNa3c5Wm9na2M?oc=5",
+    "source": "WANA News Agency",
+    "published_at": "2026-12-11T17:27:07+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 17:27:07 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+missile&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "547e6f7cf2130896c97ad289923ffb2eb86cf463",
+    "article_id": "5ec13e21bfba7fb00123249ed479b09a9dcd086d",
     "source_weight": 1.0,
     "classification": {
-      "label": "escalation",
-      "strength": 0.8,
-      "reason": "Iran advancing missile development capable of striking the US raises tensions and risk of conflict.",
-      "event_key": "iran nuclear capable missile development"
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "larijani iran s missiles can already reach us bases in europe wana news agency"
     }
   },
   {
-    "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
-    "summary": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation CNBC",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
+    "title": "Iran’s missiles can already reach US bases in Europe - Mehr News Agency",
+    "summary": "Iran’s missiles can already reach US bases in Europe Mehr News Agency",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMDBadXd2dHc2MnVwLW5SRnAzNlY1RG0ydGFNdF84QnNCWlFqd3BEZ3NNcU5zX251bU1pc0pRb3o3UkJzd1Uxb0ZiVHJGc0xsaVhzbmlQRVBGRmFmWEtNWHFrcUJKaVloQnRZT1JMQTJ1TnUtc2NaWUVEV0JhWmFRLXpfVlFOczdkZDVnbXRIZWRMQQ?oc=5",
+    "source": "Mehr News Agency",
+    "published_at": "2026-12-11T21:01:00+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 21:01:00 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+missile&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "5533c78aa9caa7da5ce65959731d2f2aef31ab9c",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "iran s missiles can already reach us bases in europe mehr news agency"
+    }
+  },
+  {
+    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue - CNBC",
+    "summary": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue CNBC",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RN1BIOUNLUDBEY3R1bEdmZXhvcFF1YXhFZTFOTVhDbS1zREl0MmZsTkRaWTVmdDYwRG1COU1kTFM1bHNUSFhxeVU4SnFRRzVndnZIallrSl8tUVNCWnFLeDBmaG5Ec3hRQ3g2by1hUDYtVWpna3ZhT05yNVdtczDSAYQBQVVfeXFMT0lHTTVLalJFVlozbGNsd1ZyVndNMl91RmpkMFFGd1cySXRCSlFQZW9URGRjdlNDbGVRUTZsUkVTQ1VkZmlzdV9BV0g1T1ZWTFYxd3NJTXB3UUlZcTFaSloyWlVaQ3EzUmdrU3lIS3ZrZ0VQYWpKbEJaX0xWYkhtd1g3NHgx?oc=5",
     "source": "CNBC",
-    "published_at": "2026-12-11T04:22:00+00:00",
-    "raw_pub_date": "Fri, 11 Dec 2026 04:22:00 GMT",
+    "published_at": "2026-12-11T18:52:51+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 18:52:51 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+escalation&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "af2a1f1a853931a76c712af43a2db06c8a3836aa",
+    "article_id": "ba814d3a70413afba208bf28466281658dfe2199",
     "source_weight": 1.0,
     "classification": {
-      "label": "deescalation_signal",
-      "strength": 0.6,
-      "reason": "Political shifts in US and Israel raised hopes of de-escalation rather than reporting actual ceasefire or strikes.",
-      "event_key": "political shifts deescalation hopes"
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "u s naval blockade against iran could trigger escalation as tehran runs out of o"
     }
   },
   {
-    "title": "‘Right now there is NO plan’: Top US commander’s warning before Iran war - NewsCord",
-    "summary": "‘Right now there is NO plan’: Top US commander’s warning before Iran war NewsCord",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlSHhNazRMc2RPWnE2SVBLN2RLelNvbzZXTlgxTXBuUU5zc1lCTE90M2t4QU5rM0xJWDFOTmNuUG04emo0aEphZkoxUm94Tkk5SWNDNy1wX3puVXFjcnpDSHFINnM2ZlIzVi1MSlFtOVYtc2QwWTZIX3EwUFNVRFU?oc=5",
-    "source": "NewsCord",
-    "published_at": "2026-12-10T19:04:28+00:00",
-    "raw_pub_date": "Thu, 10 Dec 2026 19:04:28 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+warning&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "26ed215a00484e534472b8adbaea8402e09fd12c",
+    "title": "Oil prices fall sharply as U.S. and Israeli political shifts raise hopes of Iran de-escalation - Quartz",
+    "summary": "Oil prices fall sharply as U.S. and Israeli political shifts raise hopes of Iran de-escalation Quartz",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qY25tUzlTTUVEU3lrLU9hVFdhcWNCdllSNVQ3eGFocE55ZDNpTktaU2s5Ql95QUh5VnBmQ21mNTloblNHemZHQnV6NzZCZWFLclJHR25QWTIyMTVWYzJfZE54Z1Zla3ZCY1prOUNza014RVlPQWE3bFF3?oc=5",
+    "source": "Quartz",
+    "published_at": "2026-12-11T12:38:03+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 12:38:03 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+escalation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "4d81b17641b594348414121f65430a656fb55782",
     "source_weight": 1.0,
     "classification": {
-      "label": "escalation",
-      "strength": 0.75,
-      "reason": "US commander's warning signals rising tensions and potential military action rather than diplomacy or restraint.",
-      "event_key": "us commander warning before iran war"
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "oil prices fall sharply as u s and israeli political shifts raise hopes of iran "
     }
   },
   {
-    "title": "US Military Chief Warned Trump Admin. of Potentially Ugly Consequences of War on Iran - اسلام تايمز",
-    "summary": "US Military Chief Warned Trump Admin. of Potentially Ugly Consequences of War on Iran اسلام تايمز",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdUpsSmYyU3lKSG1BWWpKRWNvWTFGRnBRSHo2ejhLUVBNc1o2bW9oYzhNRXFWMGh0TzQ1b3RQY2NmV2wwNVZJQ2tLUGFzenE2S1lwWWdfZVZjS19iTm5zaWZfM242TXZzc2lkZGJOZmN0ZUlFNzJrS25Vd0ljc3JaODVmT1lDdzBUdU9qRGl4UjduWUloN25DcVBZYURPM2lWejBHd245Q05XZ2FhTkVaVFFjdV94aXl6Smhqdm5aTTRSQQ?oc=5",
-    "source": "اسلام تايمز",
-    "published_at": "2026-12-10T23:30:26+00:00",
-    "raw_pub_date": "Thu, 10 Dec 2026 23:30:26 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+warning&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "0edbaf81dc5caa6a57af822276c4e0a66c1b87c8",
+    "title": "Oil Falls After US House Vote Indicates Potential Iran War De-Escalation — IEA Sees Demand Declining In Q4 - TradingView",
+    "summary": "Oil Falls After US House Vote Indicates Potential Iran War De-Escalation — IEA Sees Demand Declining In Q4 TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT3k5ZmhMaHoyb3daV0xSdlUtSEVxSlI2R0RDeHpMVTY0cGdBUmRkcGlCZlU3dmJic1o5QTE1QVduV1czVlYyZXpfWm01czZTRzFSWnFRX19UY1M1RDFfVWhDQk1qQnY1Tk1obEUzdnlWVVE0T3QxWXJKMW9QTTBNbmRWTlByUGNUTExtS0ZJNFpyVTR3eTFlZ3N1WG5GYjJDZFNHNmNVRnRyRWxLZ21JS1VObEJ6X3NuclZaZlpuR2xCUTVpeUJYNlJoV3JYR2lST01mUjVmSFJ1Z3RILURIU0MyM0ZNRkRHYm9OQ01Yc3pMVGlKVzVPcg?oc=5",
+    "source": "TradingView",
+    "published_at": "2026-12-11T12:55:47+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 12:55:47 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+escalation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "849722650edc38d036d1a778cd9d1cd3dd578624",
     "source_weight": 1.0,
     "classification": {
-      "label": "deescalation_signal",
-      "strength": 0.65,
-      "reason": "US military chief cautioned the administration about consequences, signaling restraint to avoid war with Iran.",
-      "event_key": "military chief warned admin on iran war"
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "oil falls after us house vote indicates potential iran war de escalation iea see"
+    }
+  },
+  {
+    "title": "Oil falls as U.S. and Israeli political shifts raise Iran de-escalation hopes - PrimeXBT",
+    "summary": "Oil falls as U.S. and Israeli political shifts raise Iran de-escalation hopes PrimeXBT",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNc2ExaFFnZE8wQ3lMQ09JaWd1bHFLdkJYZnB4dnB1Nmt4U0Vvdm5VTDN0MUx2SU5QWTVTUjRxYVZFalVhb2VMVVBzVlNNQnFHZkNITmQtb1NYT05nekd5UFU5d1lHNzRqZnRUWEVnOVpJZDZGaUFUdGw5UGJfcndJSmppWjhnRFNnbkViaUlDNEJPa3hGczNSb2RhclBWMzAteUdDMWhR?oc=5",
+    "source": "PrimeXBT",
+    "published_at": "2026-12-11T11:02:25+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 11:02:25 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+escalation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "dc519743d50a3fd2b4a8e652059b9a37bb8f9d5c",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "oil falls as u s and israeli political shifts raise iran de escalation hopes pri"
+    }
+  },
+  {
+    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue - Forex Factory",
+    "summary": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue Forex Factory",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ085NVpZalNkZmdkMVZMcmxhZF83ZnBNNnVwVHExTW51eUpKYXlFdTQtOWQxOUdnN1JUZWlNNmNvajV0SER3M0VzVGpJb2ZuQmZJRnZoS3NiZXNOeUlVMmFvZEs0bWZzSzdMczcyQVAwbHdoTEEyM2U0ZHZMVVVMakFvbzNuMGs2ZGZ4U2lrY1ZzWUpfbGlSOHVzbzNFQdIBowFBVV95cUxPRUNrRzJlazllLU1LcWFrdnJsY2drZ3h2VzJRQ012S3NxQldKdWIzcV83UUU4R1N6d283UTZhQ1Z1dmFSMGpCNVNMam5WQUN5bk9ZNDVQTTFVT21SanJoUHdJSHpFVjZBbWQtNUlKellfRzFNa3QzSWVWOHNPeHluUGFYeG03U01YaU8xUDdaQ3hEUEhnRzRQeGRoQmVxWEdPMnBB?oc=5",
+    "source": "Forex Factory",
+    "published_at": "2026-12-11T18:44:00+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 18:44:00 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+escalation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "b9fda3ad3b9c30337a04aef3407e14d2cfae0246",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "u s naval blockade against iran could trigger escalation as tehran runs out of o"
+    }
+  },
+  {
+    "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC Africa",
+    "summary": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation CNBC Africa",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb1pWTUR4MWZza0JmNHRoaC1wa3ZmQlBXQndfT1NyUVZVUDh6NWxTNVlrTGtGNFVuMlJVcjN6THlZSnpuN2lMWGx3N2tEVkZDUmFfSXFSdE8wWHk2aW9ROXZrUWpkNFp2cmVVd1BfandidHhVdVJwNlZCeXVkZlpCMWdYeTVVSFBFQjJiTXJwMWJOclR4dGNjdHVRc29JRjMyeTZTd1BpLWxSeTAyamk4RnJSS1RaUmhla1J0ZXFxUEpfUWhpMzk0?oc=5",
+    "source": "CNBC Africa",
+    "published_at": "2026-12-11T12:46:57+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 12:46:57 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+de-escalation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "896c209e7112274ac297c7d296799c1bc9cf371c",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "oil prices slide as political shifts in the u s and israel raise hopes of iran w"
+    }
+  },
+  {
+    "title": "U.S. Stock Preview | Expectations for de-escalation in the Iran conflict reignite, sending international oil prices down more than 5% and lifting the three major index futures; Jensen Huang apologizes after an inquiry session, with NVIDIA shifting from selling chip - 富途牛牛",
+    "summary": "U.S. Stock Preview | Expectations for de-escalation in the Iran conflict reignite, sending international oil prices down more than 5% and lifting the three major index futures; Jensen Huang apologizes after an inquiry session, with NVIDIA shifting from selling chip 富途牛牛",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWpnci1UNDRsSG5GU1BKaTY4YlYtM3J2clBQTzdIWFdjZG0yc09wQjNQMGkyR1loS2xkLWR4X2RyS2U3aElMLWtqOXk4Q0ctVkV0NnNtcFFLVS1tZW9kMWthbTUxNG9mZnI1TnBJU1gyOUxVSkJrQ3VabGQ4M3NKbXZTNU5WR0hMNnhlVU5IRFVwVnlpVXFuQ3BIWW1vNDk1VlRfVQ?oc=5",
+    "source": "富途牛牛",
+    "published_at": "2026-12-11T12:22:00+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 12:22:00 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+de-escalation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "e7398f5ac42055c0b1186f9bdd79798a373926c4",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "u s stock preview expectations for de escalation in the iran conflict reignite s"
+    }
+  },
+  {
+    "title": "US issues Iran travel warning, urges citizens to leave country amid rising West Asia tensions - DD News",
+    "summary": "US issues Iran travel warning, urges citizens to leave country amid rising West Asia tensions DD News",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdU9wTUx4WGNQcXpWbEJpWk9TdEpkb3lrbDRVZWNfcl9kUVRvWUpsZnp2cG90d05FeU44djd0bGZiM1ExZWttTFR4Y2s2clc1THZPNnBXSjFOOGl3WnllQk5vN3lWNVhRNGg0UWYyNTB2Wk4xWU5yVjFBdGxvRmh2VHdHc3ZCRUlicnhmUEU1bUlWazZPRTJOZmtPUFM2eTBhNDBVRVFuLW90Vmpjdm9CbHF4RVVnbE5xVEE?oc=5",
+    "source": "DD News",
+    "published_at": "2026-12-11T18:34:57+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 18:34:57 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+warning&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "a4095fa3d0d353823896b0c5677b26b9ddb4ea28",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "us issues iran travel warning urges citizens to leave country amid rising west a"
+    }
+  },
+  {
+    "title": "Trump ignored his commander's warning on Iran, and Americans are paying the price - Las Vegas Sun",
+    "summary": "Trump ignored his commander's warning on Iran, and Americans are paying the price Las Vegas Sun",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONTZPa1pyNXlRTXNuNUJnQnJCTEhveWtfRVFVa200cjhfX0ZXR2dIWkhSQTNvQnQ2S1hCQ0JDSU15YWlHMU52Q29iSmk2dENuQXpUNW5weUJaUUlTZjZZRDJ4ZUlSdGdnRWNFU2N0ZDczSnNMYy1RelY2ZGNoY3FMbWsxUlBTNFlCV3EzTG5Hc0lnV2pMVlhF?oc=5",
+    "source": "Las Vegas Sun",
+    "published_at": "2026-12-11T10:00:00+00:00",
+    "raw_pub_date": "Fri, 11 Dec 2026 10:00:00 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+warning&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "f2883ea1bd056d2de9e78a72ccdc5138c86847b5",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "trump ignored his commander s warning on iran and americans are paying the price"
     }
   }
 ]
