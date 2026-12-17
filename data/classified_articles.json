@@ -1,87 +1,138 @@
 [
   {
-    "title": "How did an alleged ‘conman’ become a go-between in US-Iran talks? - Al Jazeera",
-    "summary": "How did an alleged ‘conman’ become a go-between in US-Iran talks? Al Jazeera",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOVNPYkRHNUdnU1Rzd3JES2djbTFCV29GMzZuQVZDQWJaSk0tZ3NrVndod1NFTGpYZW9FRXlOWWwxOHFkcFFOWXFHZ2hJaEZMMzd2eU9jdEtMOWxSR2wxSnhlV1owa1cwZHRId1Y4WncxV2E1QXFjZVFYUDR4dkRVZkQyRm8zNldNMmtaZENfR2VaRC1uVTRkeWRsVS1SenVXTE5XV091MNIBrAFBVV95cUxNWlVWWWk5aTRHcThPRjB1Z2hUU1pWM0xrSkFNQXJCR3I2QzVJejBvaVVZME1GZHFlak9pYktfQVZzamdKRGQ2R1lsSUtaOTQtSnVqV1BBcGl5NlM3MFE4T1hmdF9sMUlkWl92c2tlVWZPMnE0dElaSDE1Nk1hMWRfLWNLaGhhek8yNnVZa1lCVEoxQ2FoNWF2ZXhSakFTSnRJeW44N3U5MFlpOW8z?oc=5",
-    "source": "Al Jazeera",
-    "published_at": "2026-12-17T11:46:44+00:00",
-    "raw_pub_date": "Thu, 17 Dec 2026 11:46:44 GMT",
+    "title": "Iran says no serious negotiation process with US underway - Al-Monitor",
+    "summary": "Iran says no serious negotiation process with US underway Al-Monitor",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ09WQW5kYUVkSjZ3dmtnQ1JSVW9wVmxIZ2dfb3NMUXNvdEdJWkJra1FMdU5GMnBzTVJzdGZrbFo0OEk1VDBwaXdRWnBHcGtxTUFmWkx0Um5BNUJZcGFzdXFLdzRwWDdCTGJHOHQ2eFkxbDlUU2ZaWEtoUnhqTVhLQ2h3NE5XX3BNMm9KaV9SREhKajRVYkFuQVZVN1BTdw?oc=5",
+    "source": "Al-Monitor",
+    "published_at": "2026-12-17T20:23:01+00:00",
+    "raw_pub_date": "Thu, 17 Dec 2026 20:23:01 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+negotiation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "95351f8a9c62f8b6a523ecb9b2cd72cd673da297",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "iran says no serious negotiation process with us underway al monitor"
+    }
+  },
+  {
+    "title": "Iran says there is no serious negotiation process with US underway - The Times of Israel",
+    "summary": "Iran says there is no serious negotiation process with US underway The Times of Israel",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNczM0YjBkeVNGZmdYWFIxYURRZ0hlMDAtQ2VBS005dkFuYjRSQkJyaGxOOFZQemhibm5uZ1NpZDlSZ0hPNXUwNHBNR25pVjFXaktpOFZfQkNpVFhVQWs2WUpRUjZiT1p5YlVJYlBVVFZsWTdZcVRhM1FiTXJoME5sZWg3Z3p3cEMzWVEzNTB6eFpXSWpIYnlscU53N1QydkdMZUQzekFhdDB4NU4wZkZCeEp3?oc=5",
+    "source": "The Times of Israel",
+    "published_at": "2026-12-17T20:15:48+00:00",
+    "raw_pub_date": "Thu, 17 Dec 2026 20:15:48 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+negotiation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "2394b0bfa6c2d0e7d9e5d9ca6cab2b0019f5dec7",
+    "source_weight": 0.95,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "iran says there is no serious negotiation process with us underway the times of "
+    }
+  },
+  {
+    "title": "Iran says there is no serious negotiation process with US underway - Middle East Eye",
+    "summary": "Iran says there is no serious negotiation process with US underway Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbHM0eGIybkFMbUpDTDU4RTkxTG1jei1FRVpwcUw0VzFPM0lqSXpQa0hoaDRNREcxYzcyYmYtS2JpbFJHSmpnUGxvUmU0SkI5cThMaWpuTmlMcC1FczhremxkQTg0V2JCZlVSLWl3LXZtQVlUYlpGaldOMkRabnhFc1BISV9xazFGRzdFNWlwbEQtSENOeEtJYS1UZjJpNWhsajFkdGc4WGdKWVhuZ3djay1UYS1LQQ?oc=5",
+    "source": "Middle East Eye",
+    "published_at": "2026-12-17T20:46:00+00:00",
+    "raw_pub_date": "Thu, 17 Dec 2026 20:46:00 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+negotiation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "a436c6e8aa0518f7dad8ffbc15f622bdddf9cccd",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "iran says there is no serious negotiation process with us underway middle east e"
+    }
+  },
+  {
+    "title": "Iran says no serious negotiations with the US are underway - Українські Національні Новини (УНН)",
+    "summary": "Iran says no serious negotiations with the US are underway Українські Національні Новини (УНН)",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMnpISGdLQlBEcW1TSExQQnRDNDBCNFhRMXZVa3BMUjYxa0g4bmw0MHh6YkNKbDN2WXNvM0ZORFJmdHhTZW1CWkRla1ByV1J5YjcwTHRMeGwyWHZsSjJUVF9UREZzanc4cjJkRjNYd1RJU3ZrU0NIb2xOa2I5aTQ2VWRvaG1yWWQy0gGHAUFVX3lxTFA3YlRLMzNwM1VrZnFzdm9kVzZ1eFVkMU90X3I0andGOHllbkYwY1VkQjNYdFdORW5BcUl3bVp0S3dXamF4U2QtWlhNZEN5WUI2OWx3WFZONENqMzU2RzFKVmxTWGN0NUNMY1NSYUJYUkVnbTNWNXpWaElqTFQ0dmhkZnp6ZmI5dw?oc=5",
+    "source": "Українські Національні Новини (УНН)",
+    "published_at": "2026-12-17T20:38:17+00:00",
+    "raw_pub_date": "Thu, 17 Dec 2026 20:38:17 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+negotiation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "e60a5d40ff47c29e46e5cec6c0bdba105513040f",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "iran says no serious negotiations with the us are underway"
+    }
+  },
+  {
+    "title": "Iran says no serious negotiation process with US underway - The Lufkin Daily News",
+    "summary": "Iran says no serious negotiation process with US underway The Lufkin Daily News",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObGhsM0M4RkRKNURabVZlcTFCRkhqSm4zVmpuckNIdFdUa1MtVldLRGNLaW1idjlTbVdkTEwyVHhVSUVqQU1zX1owbFk5YkFWS1lqcE0zWlhpal9yRG9DanRFdFZIcFlUUklWa1VuOHdLMUxqeS0wdU9wcFRPdHZ2UG5RMUNIZTRNdEhXUzJWZmpiRWRRNDZTNERNYXJMazl4ekh1cGhTN3l6ZFpFa0ZTUEtIWF9DTzJoeFBJdFRoVS13dDZ3R3J0MWdnUXdCWHdtTWg0TzFQUy05dUNnbEtfbVZKVHNZdEdJaXp4TDFR?oc=5",
+    "source": "The Lufkin Daily News",
+    "published_at": "2026-12-17T20:22:23+00:00",
+    "raw_pub_date": "Thu, 17 Dec 2026 20:22:23 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+negotiation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "a6bc1a8c5fc4b131e34434fc1c19c071da5120ec",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "iran says no serious negotiation process with us underway the lufkin daily news"
+    }
+  },
+  {
+    "title": "Iran says there is no serious negotiation process with US underway - marketscreener.com",
+    "summary": "Iran says there is no serious negotiation process with US underway marketscreener.com",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemJrdXlrTUY0anY4VzVvV1VZTGlnVi0zb0xyR09Pa0tQQmt4RFFuVEktSWRjQnpWVmlaNVJDa2hpNFBRYjd2UzlSTzM2UnZtYUFkWm1ad0Zlb3p0YTdSTUNUUTlrd2YyRFlMQ2FLNERCTDM5SldwdERRXy00TTd2UHY4a0x0WGNqc1doWUcyNDNnSzI2VWV3SEpvOW9ZekM5UDNCTlJLZWhmdGU1eWFlWUc0VnNGQ2tjazM4?oc=5",
+    "source": "marketscreener.com",
+    "published_at": "2026-12-17T19:35:16+00:00",
+    "raw_pub_date": "Thu, 17 Dec 2026 19:35:16 GMT",
+    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+negotiation&hl=en-US&gl=US&ceid=US:en",
+    "article_id": "5fd637d8c347d8e3da660c9d285c02d5cd7aadb8",
+    "source_weight": 1.0,
+    "classification": {
+      "label": "irrelevant",
+      "strength": 0.0,
+      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+      "event_key": "iran says there is no serious negotiation process with us underway marketscreene"
+    }
+  },
+  {
+    "title": "Israel's new defense minister and US military commander discuss 'Iran threat' - Arab News",
+    "summary": "Israel's new defense minister and US military commander discuss 'Iran threat' Arab News",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFJRNlNKS2RQcjJWLV9DM0s3aHZhWlBkRnQ3d2ZsM0JWdmtUWlRvMUctOVB3Q2pJMEhQS0pKOF95azdsMHcyMXRmSzBpRmtLNHNWTkFrOTlMSVVQMnBPeHRweV92MXdMME1OUmNsZzNmS1ZoTmFMSTQ1M0V0YVEzMGlmb3ZOMDl1cVNfX2hxOTB0Sjkxd1NJUmhQU1RKaklUNlhrVUgyZEl2eWlhRkdqelZYMFpEZTJVdW1r?oc=5",
+    "source": "Arab News",
+    "published_at": "2026-12-17T19:03:37+00:00",
+    "raw_pub_date": "Thu, 17 Dec 2026 19:03:37 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "d850990684e2af25628f94c8af290755f56b7b2a",
+    "article_id": "28919336b1f4f2a797058b13e78a6bcfdba68173",
     "source_weight": 1.0,
     "classification": {
       "label": "irrelevant",
       "strength": 0.0,
       "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
-      "event_key": "how did an alleged conman become a go between in us iran talks al jazeera"
+      "event_key": "israel s new defense minister and us military commander discuss iran threat arab"
     }
   },
   {
-    "title": "Indian-Born, Accused Of Fake CIA Claims, Now In US-Iran Talks: Who Is Gaurav Srivastava? - NDTV Profit",
-    "summary": "Indian-Born, Accused Of Fake CIA Claims, Now In US-Iran Talks: Who Is Gaurav Srivastava? NDTV Profit",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd2N4Vzd0QWdtbDFMLTFZMnU2akUxZDhZcWJHNVBBa3dfSVMtSEViNVJVNTJucVV0QnBqNVFUUlhZZV94dm85eEZuQmx1dWtyZE1YeXhfTUFLVDROZmlkLW12STVNV1B3aWgzRlU5RjdfbXk3VVRldWhaY3h2bDhDM3J1V2F4ZVRLS190QlBwSnNELV82d0xJTzY0Ymk1NHpJUFl3WDc1VGRnQnBEbHQ2R3dGS0c3T0d1SnRWX1gwSnluQ1ha?oc=5",
-    "source": "NDTV Profit",
-    "published_at": "2026-12-17T12:02:24+00:00",
-    "raw_pub_date": "Thu, 17 Dec 2026 12:02:24 GMT",
+    "title": "US seeking to contact Iran through multiple channels, but no serious negotiations underway: Araghchi - Anadolu Ajansı",
+    "summary": "US seeking to contact Iran through multiple channels, but no serious negotiations underway: Araghchi Anadolu Ajansı",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcUYwcHdLbmg5Q1B4ZC1ZTmQxaU1YNE40MDdvMmtJYW5mLXZCRnFQVU9TRlBWdlBVS3h6UkdJMlAyZTI4clZWdU9jRVFZVG10UzVhVmdiM1BxOWxYbkhKNERpM2ozNktFNTRadmVzZGRxZVZuQWZrTkx3eTRrdW1BUW5TUU1PNkNJQ050dGFLWjdLcFh5QXVjQUp2SW43aHJIZXA5dlpIUFhMRFEtT2lJN3dodDJua1UxbTd2YTh4TWstVUNJZDNQSnhnU3RpRXYxMVJn?oc=5",
+    "source": "Anadolu Ajansı",
+    "published_at": "2026-12-17T19:50:11+00:00",
+    "raw_pub_date": "Thu, 17 Dec 2026 19:50:11 GMT",
     "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+talks&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "6bd4d8fce62b5880004d1c5efac81a01a18138dc",
+    "article_id": "f75b968c9813faf9c3ddfd2b04be1b223851933b",
     "source_weight": 1.0,
     "classification": {
       "label": "irrelevant",
       "strength": 0.0,
       "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
-      "event_key": "indian born accused of fake cia claims now in us iran talks who is gaurav srivas"
-    }
-  },
-  {
-    "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations - Fox News",
-    "summary": "Iran's push into Africa triggers stark US sanctions warning to 3 nations Fox News",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONXAwWU1hUVh6b1FUb2RoVmY5Z2pva005a3lDblJyX0pMaEN4YWNfakJ2VkpGY3dIMUFjVFVqaE82aF9ZQ0xJRDRXSkhIbUE5LVlmSmZwbkNZWXRBZHExay1ZWmxJRUROYmc0Sm96SGgxcnRsWTMtTDh3T192R0JmamEzbm9UZGlNaS1mMG95eUZILXAxMTU0adIBngFBVV95cUxQbGx1OEhRclUxNG1tSjVBRC1XMllDY09TbXd3ZHE0dlVWS0d2ak4xeWlVb3J5LTRvU2E0emYwR0J2ZzlVbDEwXzh1WGdaNl8wZk4wd2paSzR6X2FmX3NoMy15NGMwaEZZaUttYlZCdzZ6QTYxbmsxRUpHMzFoRjZGMzFhbE9wU0JYYmtYX0FqSVRIMElRRU1EZUxrd1Radw?oc=5",
-    "source": "Fox News",
-    "published_at": "2026-12-17T16:18:16+00:00",
-    "raw_pub_date": "Thu, 17 Dec 2026 16:18:16 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+warning&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "0560efdb038e94ff286ea70d0be022fbdbdc1d84",
-    "source_weight": 1.0,
-    "classification": {
-      "label": "irrelevant",
-      "strength": 0.0,
-      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
-      "event_key": "iran s push into africa triggers stark us sanctions warning to 3 nations fox new"
-    }
-  },
-  {
-    "title": "Iran makes new power play in Africa, triggering US sanctions warning - Yahoo",
-    "summary": "Iran makes new power play in Africa, triggering US sanctions warning Yahoo",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOci04QzNwd0hMNHppNEcwb3owQmFEOWt2UVo5VTlVN0hkNTFqZDNyZ0Eyd2dROFE3YkIweFBnODdYa1Q1YVZQdzFudUFYWm50a3VKb3JFaHVkVllRd0VuSElTeG1ZRUxTWHhYZXlsZm1HYlAxT3lIREJ0bmpsLWNNVTg0bw?oc=5",
-    "source": "Yahoo",
-    "published_at": "2026-12-17T16:14:16+00:00",
-    "raw_pub_date": "Thu, 17 Dec 2026 16:14:16 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+warning&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "8baed28e7f6a260d78ef0d4aae6a59e9a411ca8a",
-    "source_weight": 1.0,
-    "classification": {
-      "label": "irrelevant",
-      "strength": 0.0,
-      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
-      "event_key": "iran makes new power play in africa triggering us sanctions warning yahoo"
-    }
-  },
-  {
-    "title": "Iranian army warns US of response beyond the region to any attack - DNE Africa",
-    "summary": "Iranian army warns US of response beyond the region to any attack DNE Africa",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xX2dRQnplQkdtR012LXNRTlNrZnJNQ0NBZmN5RGV5eURmdExSbmFISTI0OFpCNzZ0N2hheHY0RjVFbUZFYzRiWGhUdVJFNGNBSzd0QmkzRXdEWllVMDhxRURpNVg1SUpUT3Vv?oc=5",
-    "source": "DNE Africa",
-    "published_at": "2026-12-17T11:49:50+00:00",
-    "raw_pub_date": "Thu, 17 Dec 2026 11:49:50 GMT",
-    "feed_url": "https://news.google.com/rss/search?q=%28%22Iran%22+OR+%22Iranian%22%29+%28%22United+States%22+OR+U.S.+OR+US+OR+American%29+warning&hl=en-US&gl=US&ceid=US:en",
-    "article_id": "8fe2e18912e2e29f678ee2b677adf6055025cd1b",
-    "source_weight": 1.0,
-    "classification": {
-      "label": "irrelevant",
-      "strength": 0.0,
-      "reason": "classification_failed: Error code: 404 - The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
-      "event_key": "iranian army warns us of response beyond the region to any attack dne africa"
+      "event_key": "us seeking to contact iran through multiple channels but no serious negotiations"
     }
   }
 ]
