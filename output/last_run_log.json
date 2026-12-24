@@ -1,16 +1,16 @@
 {
-  "started_at_utc": "2026-12-24T09:49:26+00:00",
+  "started_at_utc": "2026-12-24T18:16:56+00:00",
   "openai_model": "gpt-5-mini",
-  "window_start_utc": "2026-12-24T01:08:51.035254+00:00",
-  "window_end_utc": "2026-12-24T09:49:26.066601+00:00",
+  "window_start_utc": "2026-12-24T09:49:26.066601+00:00",
+  "window_end_utc": "2026-12-24T18:16:56.761410+00:00",
   "steps": {
     "raw_fetched": 360,
-    "time_filtered": 9,
-    "keyword_filtered": 2,
-    "deduped": 2,
-    "after_seen_filter": 2,
-    "classified": 2
+    "time_filtered": 16,
+    "keyword_filtered": 4,
+    "deduped": 3,
+    "after_seen_filter": 3,
+    "classified": 3
   },
-  "finished_at_utc": "2026-12-24T09:49:57+00:00",
+  "finished_at_utc": "2026-12-24T18:17:40+00:00",
   "summary": "이번 실행 구간에는 전쟁 확률을 의미 있게 바꿀 만한 새 관련 기사가 거의 없었다."
 }
